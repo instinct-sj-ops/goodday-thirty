@@ -1022,3 +1022,14 @@ body{background:#120C05}
   .daystick{justify-content:flex-start;margin-top:10px}
   .daystick .stick{font-size:6.6px;padding:8px 12px}
 }
+
+/* private page: compact plate rows */
+.prow2{display:grid;grid-template-columns:minmax(8em,9vw) 1fr minmax(5em,8vw);gap:1vw;align-items:center;padding:.85vh 0;border-bottom:1px solid rgba(34,25,15,.16)}
+.prow2 .nm{font-family:var(--disp);font-size:1.02vw;line-height:1.2;color:#2A1E0F}
+.prow2 .st{font-size:.78vw;letter-spacing:.04em;text-align:right;white-space:nowrap;color:#5A4A33}
+@media (max-width:899px){
+  .prow2{grid-template-columns:1fr auto;gap:.3rem .8rem;padding:.7rem 0}
+  .prow2 .nm{font-size:1rem}
+  .prow2 .st{font-size:.72rem}
+  .prow2 .pfill{grid-column:1 / -1}
+}
