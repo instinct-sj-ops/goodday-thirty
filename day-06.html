@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Day 06 · The Reader v1</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="album.css">
+</head><body>
+<div class="page"><div class="daywrap"><div class="leafblock">
+  <div class="dayhead">
+    <div class="dn3"><small>Day</small>06</div>
+    <div class="dt3"><h1>The Reader v1</h1><p>I can turn a document into a structured answer, on purpose.</p></div>
+    <div class="meta3">
+      <div><span class="lbl">Date</span><b>Mon 28 Dec</b></div>
+      <div><span class="lbl">Plate</span><b>II · The Reader</b></div>
+      <div><span class="lbl">Six blocks</span><b>6 h 30 m</b></div>
+    </div>
+  </div>
+  
+  <div class="daybody">
+    <div class="daycardcol">
+<figure class="plate ">
+  <span class="mount tl"></span><span class="mount tr"></span><span class="mount bl"></span><span class="mount br"></span>
+  <div class="plate__in"><div class="plate__pad">
+    <div class="plate__head"><span class="plate__no">Plate <b>II</b></span><span class="plate__no">days 5–9</span></div>
+    <div class="plate__artwrap"><div class="plate__art"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h22" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h32" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx2" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg2" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg2)">
+ <path d="M150 200c-34-13-62-9-96 6v46c34-15 62-19 96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200c34-13 62-9 96 6v46c-34-15-62-19-96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200v52" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M68 220h66M68 229h66M68 238h48M166 220h66M166 229h66M166 238h48" stroke="#22190F" stroke-width="1.3"/>
+ <path d="M54 214h-14M54 226h-18" stroke="#22190F" stroke-width="1.2"/>
+ <circle cx="186" cy="132" r="38" fill="url(#hx2)" stroke="#22190F" stroke-width="3"/>
+ <circle cx="186" cy="132" r="38" fill="#F7F0DE" opacity=".6"/>
+ <circle cx="186" cy="132" r="30" stroke="#22190F" stroke-width="1"/>
+ <path d="M163 116q9-9 20-11" stroke="#F7F0DE" stroke-width="5" opacity=".95"/>
+ <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
+ <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
+ <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
+</g></svg></div></div>
+    <h2 class="plate__name">The Reader</h2>
+    <p class="plate__cap">API keys and environment variables, cost per call, error handling, a real server-side call, prompt and context discipline.</p>
+    <div class="plate__div"></div>
+    <div class="pockets"><span class="plbl">5 day cards</span>
+         <div class="pgrid"><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></div></div>
+    <div class="ticket "><span class="sl">stuck in</span><span class="sc">II</span><span class="sr">days 5–9</span></div>
+  </div></div>
+  <span class="sheen"></span>
+</figure></div>
+    <div class="dayblocks">
+      <article class="bigblock"><div class="bi2">
+        <div class="bs"><span>09:15–10:45</span></div>
+        <div class="bb"><h3>Build A<span>90 min</span></h3>
+          <p>Build the input: a textarea, a button, a result panel. Paste text, get three bullets and three quotes from the text. Quotes must come from the input, not invented.</p>
+          <div class="res none"><span class="k">resource</span><span class="rn">picked at standup</span></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>11:00–12:15</span></div>
+        <div class="bb"><h3>Build B<span>75 min</span></h3>
+          <p>Make the output structured (JSON) and render it as a card. Handle the empty input and the very long input.</p>
+          <div class="res"><div class="rhead"><span class="k">doc</span><a href="https://ai.google.dev/gemini-api/docs/structured-output" target="_blank" rel="noopener">Structured outputs</a></div>
+      <div class="ra">Google (Gemini API)</div>
+      <p class="rw">Shows the response schema that makes the model return JSON instead of prose, which is the whole block; 'ask it to return JSON' is the advice that breaks on the first long input.</p></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>13:00–14:15</span></div>
+        <div class="bb"><h3>Read and explain<span>75 min</span></h3>
+          <p>Read the prompt he wrote. Find one instruction the model ignored, and change the prompt until it obeys. Write down what changed.</p>
+          <div class="res"><div class="rhead"><span class="k">doc</span><a href="https://ai.google.dev/gemini-api/docs/prompting-strategies" target="_blank" rel="noopener">Prompt design strategies</a></div>
+      <div class="ra">Google (Gemini API)</div>
+      <p class="rw">Has the instruction-following and few-shot sections needed to fix the one instruction the model ignored; a prompt-engineering course covers ten techniques he will not use this week.</p></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>14:30–15:30</span></div>
+        <div class="bb"><h3>Fix and verify<span>60 min</span></h3>
+          <p>Feed it something hostile: a wall of text with no full stops, a document in another language, a page of numbers. Note what breaks.</p>
+          <div class="res none"><span class="k">resource</span><span class="rn">picked at standup</span></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>15:40–16:40</span></div>
+        <div class="bb"><h3>Apply, three roles<span>60 min</span></h3>
+          <p>Three applications.</p>
+          <div class="res none"><span class="k">resource</span><span class="rn">picked at standup</span></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>16:40–17:10</span></div>
+        <div class="bb"><h3>Commit, log, plan<span>30 min</span></h3>
+          <p>Commit. Push. Log. Name tomorrow's first task.</p>
+          <div class="res none"><span class="k">resource</span><span class="rn">picked at standup</span></div>
+        </div></div></article>
+    </div>
+  </div>
+  <div class="dayfoot">
+    <div class="df"><b>Held at the end of the day</b><p>A working tool that takes text and returns a structured, checkable answer.</p></div>
+    <div class="df"><b>Done when</b><p>The quotes it returns are actually in the input, and the empty and overlong cases both show a readable message.</p></div>
+    <div class="df"><b>Standup question</b><p><em>Run it on a paragraph he has never shown it, live.</em></p></div>
+  </div>
+  <a class="backlink" href="index.html#route">← the route</a>
+</div></div></div>
+</body></html>

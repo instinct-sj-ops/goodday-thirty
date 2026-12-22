@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Day 17 · The Duplicate</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="album.css">
+</head><body>
+<div class="page"><div class="daywrap"><div class="leafblock">
+  <div class="dayhead">
+    <div class="dn3"><small>Day</small>17</div>
+    <div class="dt3"><h1>The Duplicate</h1><p>I can make a job safe to run twice, which is the bug that ships in real systems.</p></div>
+    <div class="meta3">
+      <div><span class="lbl">Date</span><b>Fri 8 Jan</b></div>
+      <div><span class="lbl">Plate</span><b>IV · The Watcher</b></div>
+      <div><span class="lbl">Six blocks</span><b>6 h 30 m</b></div>
+    </div>
+  </div>
+  
+  <div class="daybody">
+    <div class="daycardcol">
+<figure class="plate ">
+  <span class="mount tl"></span><span class="mount tr"></span><span class="mount bl"></span><span class="mount br"></span>
+  <div class="plate__in"><div class="plate__pad">
+    <div class="plate__head"><span class="plate__no">Plate <b>IV</b></span><span class="plate__no">days 15–20</span></div>
+    <div class="plate__artwrap"><div class="plate__art"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg></div></div>
+    <h2 class="plate__name">The Watcher</h2>
+    <p class="plate__cap">Background jobs, scheduling, external APIs, idempotency, logging, recovery.</p>
+    <div class="plate__div"></div>
+    <div class="pockets"><span class="plbl">6 day cards</span>
+         <div class="pgrid"><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i></div></div>
+    <div class="ticket "><span class="sl">stuck in</span><span class="sc">IV</span><span class="sr">days 15–20</span></div>
+  </div></div>
+  <span class="sheen"></span>
+</figure></div>
+    <div class="dayblocks">
+      <article class="bigblock"><div class="bi2">
+        <div class="bs"><span>09:15–10:45</span></div>
+        <div class="bb"><h3>Build A<span>90 min</span></h3>
+          <p>Fix the double-run: a unique key on the outside ID, and an insert that does nothing if the row exists. Run it twice and prove nothing doubled.</p>
+          <div class="res"><div class="rhead"><span class="k">doc</span><a href="https://www.postgresql.org/docs/current/sql-insert.html" target="_blank" rel="noopener">INSERT, including ON CONFLICT</a></div>
+      <div class="ra">PostgreSQL Global Development Group</div>
+      <p class="rw">The exact clause that makes a duplicate insert do nothing, with the conflict target he needs; 'check then insert' is the race the fix block catches.</p></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>11:00–12:15</span></div>
+        <div class="bb"><h3>Build B<span>75 min</span></h3>
+          <p>Add the same protection to a second path: the same record arriving with slightly different fields must still not duplicate.</p>
+          <div class="res"><div class="rhead"><span class="k">doc</span><a href="https://www.postgresql.org/docs/current/ddl-constraints.html" target="_blank" rel="noopener">Constraints (unique, exclusion, not-null)</a></div>
+      <div class="ra">PostgreSQL Global Development Group</div>
+      <p class="rw">Where the second path's protection lives, at the database level; application-level dedupe would fail the same way the first attempt did.</p></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>13:00–14:15</span></div>
+        <div class="bb"><h3>Read and explain<span>75 min</span></h3>
+          <p>Explain idempotency in three sentences, using his own job as the example. This is the sentence he will use in an interview.</p>
+          <div class="res"><div class="rhead"><span class="k">post</span><a href="https://brandur.org/idempotency-keys" target="_blank" rel="noopener">Implementing Stripe-like Idempotency Keys in Postgres</a></div>
+      <div class="ra">Brandur Leach</div>
+      <p class="rw">The clearest write-up of idempotency with real SQL and the failure modes, by an engineer who shipped it; Stripe's own page states the contract but not how to build it.</p></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>14:30–15:30</span></div>
+        <div class="bb"><h3>Fix and verify<span>60 min</span></h3>
+          <p>Race it: fire the job twice at the same second. See what the database does. This is the same bug cyrilXBT found with parallel bids, at his scale.</p>
+          <div class="res"><div class="rhead"><span class="k">thread</span><a href="https://x.com/cyrilXBT/status/2091331618979905582" target="_blank" rel="noopener">How I became an AI dev with Claude in 24 hours</a></div>
+      <div class="ra">cyrilXBT (@cyrilXBT)</div>
+      <p class="rw">The thread this day is named after: twenty parallel bids and ten duplicate webhooks, found by tests rather than by reading code. Same bug, his scale.</p></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>15:40–16:40</span></div>
+        <div class="bb"><h3>Apply, three roles<span>60 min</span></h3>
+          <p>Three applications.</p>
+          <div class="res none"><span class="k">resource</span><span class="rn">picked at standup</span></div>
+        </div></div></article><article class="bigblock"><div class="bi2">
+        <div class="bs"><span>16:40–17:10</span></div>
+        <div class="bb"><h3>Commit, log, plan<span>30 min</span></h3>
+          <p>Commit. Push. Log the before and after counts.</p>
+          <div class="res none"><span class="k">resource</span><span class="rn">picked at standup</span></div>
+        </div></div></article>
+    </div>
+  </div>
+  <div class="dayfoot">
+    <div class="df"><b>Held at the end of the day</b><p>A job that is safe to run twice, and a race he has actually triggered.</p></div>
+    <div class="df"><b>Done when</b><p>Two simultaneous runs leave the table with no duplicates, and he can explain idempotency in three sentences using his own code.</p></div>
+    <div class="df"><b>Standup question</b><p><em>Run it twice at once, then show the count.</em></p></div>
+  </div>
+  <a class="backlink" href="index.html#route">← the route</a>
+</div></div></div>
+</body></html>
