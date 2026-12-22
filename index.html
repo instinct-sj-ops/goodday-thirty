@@ -2,6 +2,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thirty days · five plates</title><meta name="description" content="A thirty-day plan for one beginner: six hours a day, five deployed projects, thirty day cards. Free stack, real artifacts.">
 <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="album.css">
+<script>window.GD_DAYS=[{"n":1,"date":"2026-12-23","name":"The Link","proj":"shopfront"},{"n":2,"date":"2026-12-24","name":"The Shopfront","proj":"shopfront"},{"n":3,"date":"2026-12-25","name":"The Storefront","proj":"shopfront"},{"n":4,"date":"2026-12-26","name":"By Hand","proj":"shopfront"},{"n":5,"date":"2026-12-27","name":"The Key","proj":"reader"},{"n":6,"date":"2026-12-28","name":"The Reader v1","proj":"reader"},{"n":7,"date":"2026-12-29","name":"The Reader ships","proj":"reader"},{"n":8,"date":"2026-12-30","name":"The Wall","proj":"reader"},{"n":9,"date":"2026-12-31","name":"The Bill","proj":"reader"},{"n":10,"date":"2027-01-01","name":"The Table","proj":"tracker"},{"n":11,"date":"2027-01-02","name":"The Shape","proj":"tracker"},{"n":12,"date":"2027-01-03","name":"The Door","proj":"tracker"},{"n":13,"date":"2027-01-04","name":"The Form","proj":"tracker"},{"n":14,"date":"2027-01-05","name":"The Tracker ships","proj":"tracker"},{"n":15,"date":"2027-01-06","name":"The Outside","proj":"watcher"},{"n":16,"date":"2027-01-07","name":"The Clock","proj":"watcher"},{"n":17,"date":"2027-01-08","name":"The Duplicate","proj":"watcher"},{"n":18,"date":"2027-01-09","name":"The Silence","proj":"watcher"},{"n":19,"date":"2027-01-10","name":"The Lie","proj":"watcher"},{"n":20,"date":"2027-01-11","name":"The Watcher ships","proj":"watcher"},{"n":21,"date":"2027-01-12","name":"The Tool","proj":"agent"},{"n":22,"date":"2027-01-13","name":"The First Loop","proj":"agent"},{"n":23,"date":"2027-01-14","name":"The Choice","proj":"agent"},{"n":24,"date":"2027-01-15","name":"The Guardrails","proj":"agent"},{"n":25,"date":"2027-01-16","name":"The Cases","proj":"agent"},{"n":26,"date":"2027-01-17","name":"The Cost","proj":"agent"},{"n":27,"date":"2027-01-18","name":"The Agent ships","proj":"agent"},{"n":28,"date":"2027-01-19","name":"The Cull","proj":"set"},{"n":29,"date":"2027-01-20","name":"The Demo","proj":"set"},{"n":30,"date":"2027-01-21","name":"The Set","proj":"set"}];window.GD_PLATES={"shopfront":{"name":"The Shopfront","no":"I"},"reader":{"name":"The Reader","no":"II"},"tracker":{"name":"The Tracker","no":"III"},"watcher":{"name":"The Watcher","no":"IV"},"agent":{"name":"The Agent","no":"V"},"set":{"name":"The Set","no":"VI"}};</script>
 </head><body>
 <main class="page">
 
@@ -253,13 +254,19 @@
 
 <section class="sec" id="set"><div class="leafblock">
   <div class="sechead"><div><span class="no">Section II</span><h2>The set</h2></div>
-    <div class="sub">Thirty day cards, five plates, six proof chips, three pins. Shown below with three cards stuck in, as an example.</div></div>
+    <div class="sub">Thirty day cards, five plates, six proof chips, three pins. It fills as you go: stick a card in on the route, log what you applied to, and the set keeps up.</div></div>
+  <div class="setbar">
+    <div class="seg"><button type="button" data-view="real" class="on">your progress</button><button type="button" data-view="demo">the example</button></div>
+    <span id="setstats">0 day cards stuck in · 0 of 5 plates · 0 of 6 proof chips · 0 of 3 pins</span>
+    <span class="devline">saved in this browser on this device · nothing is sent anywhere</span>
+  </div>
+  <div id="setReal">
   <div class="spread2">
     <div class="side">
       <div class="leafhead"><span class="t">The plates</span><span class="n">five project cards</span></div>
-      <div class="plates" style="margin-top:1.4vh"><div class="prow earned">
-  <div class="pnum">I</div>
-  <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+      <div class="plates" style="margin-top:1.4vh"><div class="prow " data-plate="shopfront">
+    <div class="pnum">I</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -296,12 +303,13 @@
  <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
  <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
  <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg></div></div>
-  <div class="meta"><div class="nm">The Shopfront</div><div class="pr">Deploy, git, HTML and CSS, a URL he owns.</div>
-    <div class="pr2">days 1–4 · 4 day cards</div></div>
-  <div class="st"><span class="foildot"></span>stuck in 26 · 12</div>
-</div><div class="prow ">
-  <div class="pnum">II</div>
-  <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+    <div class="meta"><div class="nm">The Shopfront</div><div class="pr">Deploy, git, HTML and CSS, a URL he owns.</div>
+      <div class="pr2">days 1–4 · 4 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div><div class="prow " data-plate="reader">
+    <div class="pnum">II</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -332,12 +340,13 @@
  <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
  <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
 </g></svg></div></div>
-  <div class="meta"><div class="nm">The Reader</div><div class="pr">API keys and environment variables, cost per call, error handling, a real server-side call, prompt and context discipline.</div>
-    <div class="pr2">days 5–9 · 5 day cards</div></div>
-  <div class="st">four proofs</div>
-</div><div class="prow ">
-  <div class="pnum">III</div>
-  <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+    <div class="meta"><div class="nm">The Reader</div><div class="pr">API keys and environment variables, cost per call, error handling, a real server-side call, prompt and context discipline.</div>
+      <div class="pr2">days 5–9 · 5 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div><div class="prow " data-plate="tracker">
+    <div class="pnum">III</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -368,12 +377,13 @@
    <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
  </g>
  <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg></div></div>
-  <div class="meta"><div class="nm">The Tracker</div><div class="pr">Data model, auth, persistence, CRUD, validation, what happens when two people write at once.</div>
-    <div class="pr2">days 10–14 · 5 day cards</div></div>
-  <div class="st">four proofs</div>
-</div><div class="prow ">
-  <div class="pnum">IV</div>
-  <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+    <div class="meta"><div class="nm">The Tracker</div><div class="pr">Data model, auth, persistence, CRUD, validation, what happens when two people write at once.</div>
+      <div class="pr2">days 10–14 · 5 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div><div class="prow " data-plate="watcher">
+    <div class="pnum">IV</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -408,12 +418,13 @@
  <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
  <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg></div></div>
-  <div class="meta"><div class="nm">The Watcher</div><div class="pr">Background jobs, scheduling, external APIs, idempotency, logging, recovery.</div>
-    <div class="pr2">days 15–20 · 6 day cards</div></div>
-  <div class="st">four proofs</div>
-</div><div class="prow ">
-  <div class="pnum">V</div>
-  <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+    <div class="meta"><div class="nm">The Watcher</div><div class="pr">Background jobs, scheduling, external APIs, idempotency, logging, recovery.</div>
+      <div class="pr2">days 15–20 · 6 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div><div class="prow " data-plate="agent">
+    <div class="pnum">V</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -452,22 +463,23 @@
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
  <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg></div></div>
-  <div class="meta"><div class="nm">The Agent</div><div class="pr">Tool calling, MCP, orchestration, evaluation, guardrails, cost control.</div>
-    <div class="pr2">days 21–27 · 7 day cards</div></div>
-  <div class="st">four proofs</div>
-</div></div>
+    <div class="meta"><div class="nm">The Agent</div><div class="pr">Tool calling, MCP, orchestration, evaluation, guardrails, cost control.</div>
+      <div class="pr2">days 21–27 · 7 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div></div>
       <div class="band">
         <div class="grp"><div class="lbl">Proof chips · six, and they cannot be claimed</div>
-          <div class="chips"><div class="chip on">1</div><div class="chip ">·</div><div class="chip ">·</div><div class="chip ">·</div><div class="chip ">·</div><div class="chip ">·</div></div>
-          <div class="lbl" style="margin-top:.8vh;color:var(--ink2)">first deploy</div></div>
+          <div class="chips"><div class="chip " data-chip="0" data-days="1">·</div><div class="chip " data-chip="1" data-days="5">·</div><div class="chip " data-chip="2" data-days="10">·</div><div class="chip " data-chip="3" data-days="15">·</div><div class="chip " data-chip="4" data-days="22">·</div><div class="chip " data-chip="5" data-days="7">·</div></div>
+          <div class="lbl" style="margin-top:.8vh;color:var(--ink2)">a chip unlocks by finishing the day that proves it</div></div>
         <div class="grp"><div class="lbl">Pins · three, the only thing that can be taken away</div>
-          <div class="pins"><div class="pin">empty</div><div class="pin">empty</div><div class="pin">empty</div></div>
+          <div class="pins"><div class="pin locked" data-pin="1">needs a plate</div><div class="pin locked" data-pin="2">needs a plate</div><div class="pin locked" data-pin="3">needs a plate</div></div>
           <div class="lbl" style="margin-top:.8vh;color:var(--ink2)">a pin needs a plate behind it</div></div>
       </div>
     </div>
     <div class="side">
       <div class="leafhead"><span class="t">The set</span><span class="n">thirty day cards</span></div>
-      <div class="sheetwrap"><div class="sheet"><div class="cell"><div class="stamp earned"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+      <div class="sheetwrap"><div class="sheet"><div class="cell"><div class="stamp  " data-cell="1"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -503,7 +515,7 @@
  <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
  <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
  <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
- <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">01</span><span class="sn">The Link</span><span class="dt">23·12</span></div></div></div><div class="cell"><div class="stamp earned"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">01</span><span class="sn">The Link</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="2"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -539,7 +551,7 @@
  <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
  <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
  <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
- <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">02</span><span class="sn">The Shopfront</span><span class="dt">24·12</span></div></div></div><div class="cell"><div class="stamp void"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">02</span><span class="sn">The Shopfront</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="3"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -575,7 +587,7 @@
  <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
  <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
  <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
- <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">03</span><span class="sn">The Storefront</span></div></div></div><div class="cell"><div class="stamp earned"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">03</span><span class="sn">The Storefront</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="4"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -611,7 +623,7 @@
  <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
  <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
  <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
- <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">04</span><span class="sn">By Hand</span><span class="dt">26·12</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">04</span><span class="sn">By Hand</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="5"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -641,7 +653,7 @@
  <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
  <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
  <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
-</g></svg><span class="dn">05</span><span class="sn">The Key</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">05</span><span class="sn">The Key</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="6"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -671,7 +683,7 @@
  <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
  <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
  <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
-</g></svg><span class="dn">06</span><span class="sn">The Reader v1</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">06</span><span class="sn">The Reader v1</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="7"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -701,7 +713,7 @@
  <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
  <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
  <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
-</g></svg><span class="dn">07</span><span class="sn">The Reader ships</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">07</span><span class="sn">The Reader ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="8"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -731,7 +743,7 @@
  <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
  <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
  <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
-</g></svg><span class="dn">08</span><span class="sn">The Wall</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">08</span><span class="sn">The Wall</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="9"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -761,7 +773,7 @@
  <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
  <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
  <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
-</g></svg><span class="dn">09</span><span class="sn">The Bill</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">09</span><span class="sn">The Bill</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="10"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -791,7 +803,7 @@
    <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
    <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
  </g>
- <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">10</span><span class="sn">The Table</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">10</span><span class="sn">The Table</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="11"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -821,7 +833,7 @@
    <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
    <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
  </g>
- <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">11</span><span class="sn">The Shape</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">11</span><span class="sn">The Shape</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="12"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -851,7 +863,7 @@
    <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
    <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
  </g>
- <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">12</span><span class="sn">The Door</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">12</span><span class="sn">The Door</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="13"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -881,7 +893,7 @@
    <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
    <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
  </g>
- <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">13</span><span class="sn">The Form</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">13</span><span class="sn">The Form</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="14"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -911,7 +923,7 @@
    <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
    <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
  </g>
- <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">14</span><span class="sn">The Tracker ships</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">14</span><span class="sn">The Tracker ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="15"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -945,7 +957,7 @@
  <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
- <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">15</span><span class="sn">The Outside</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">15</span><span class="sn">The Outside</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="16"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -979,7 +991,7 @@
  <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
- <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">16</span><span class="sn">The Clock</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">16</span><span class="sn">The Clock</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="17"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1013,7 +1025,7 @@
  <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
- <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">17</span><span class="sn">The Duplicate</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">17</span><span class="sn">The Duplicate</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="18"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1047,7 +1059,7 @@
  <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
- <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">18</span><span class="sn">The Silence</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">18</span><span class="sn">The Silence</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="19"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1081,7 +1093,7 @@
  <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
- <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">19</span><span class="sn">The Lie</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">19</span><span class="sn">The Lie</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="20"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1115,7 +1127,7 @@
  <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
  <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
- <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">20</span><span class="sn">The Watcher ships</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">20</span><span class="sn">The Watcher ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="21"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1153,7 +1165,7 @@
    <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
- <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">21</span><span class="sn">The Tool</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">21</span><span class="sn">The Tool</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="22"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1191,7 +1203,7 @@
    <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
- <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">22</span><span class="sn">The First Loop</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">22</span><span class="sn">The First Loop</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="23"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1229,7 +1241,7 @@
    <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
- <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">23</span><span class="sn">The Choice</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">23</span><span class="sn">The Choice</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="24"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1267,7 +1279,7 @@
    <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
- <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">24</span><span class="sn">The Guardrails</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">24</span><span class="sn">The Guardrails</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="25"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1305,7 +1317,7 @@
    <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
- <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">25</span><span class="sn">The Cases</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">25</span><span class="sn">The Cases</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="26"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1343,7 +1355,7 @@
    <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
- <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">26</span><span class="sn">The Cost</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">26</span><span class="sn">The Cost</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="27"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1381,7 +1393,7 @@
    <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
    <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
  </g>
- <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">27</span><span class="sn">The Agent ships</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">27</span><span class="sn">The Agent ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="28"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h16" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1420,7 +1432,7 @@
   <path d="M210 186H258M210 196H246M210 206H252M210 216H238" stroke="#22190F" stroke-width="1.6"/>
   <path d="M210 228H258" stroke="#22190F" stroke-width="2.4"/>
  </g>
-</g></svg><span class="dn">28</span><span class="sn">The Cull</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">28</span><span class="sn">The Cull</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="29"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h16" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1459,7 +1471,7 @@
   <path d="M210 186H258M210 196H246M210 206H252M210 216H238" stroke="#22190F" stroke-width="1.6"/>
   <path d="M210 228H258" stroke="#22190F" stroke-width="2.4"/>
  </g>
-</g></svg><span class="dn">29</span><span class="sn">The Demo</span></div></div></div><div class="cell"><div class="stamp "><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">29</span><span class="sn">The Demo</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="30"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h16" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1498,8 +1510,1320 @@
   <path d="M210 186H258M210 196H246M210 206H252M210 216H238" stroke="#22190F" stroke-width="1.6"/>
   <path d="M210 228H258" stroke="#22190F" stroke-width="2.4"/>
  </g>
-</g></svg><span class="dn">30</span><span class="sn">The Set</span></div></div></div></div></div>
-      <div class="loose"><div class="stamp earned"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+</g></svg><span class="dn">30</span><span class="sn">The Set</span><span class="dt"></span></div></div></div></div></div>
+      <div class="loose" id="slip" hidden><div class="stamp earned void"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h21" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h31" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx1" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg1" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="1" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg1)">
+ <path d="M24 252H276" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M24 258H276" stroke="#22190F" stroke-width="1"/>
+ <rect x="64" y="112" width="172" height="140" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="226" y="112" width="10" height="140" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="52" y="98" width="196" height="16" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="56" y="114" width="188" height="4" fill="#22190F"/>
+ <rect x="84" y="126" width="132" height="26" fill="url(#h2)" stroke="#22190F" stroke-width="2"/>
+ <path d="M92 134H208M92 141H180" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M64 158H236L231 188H69Z" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M69 188q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M90 158v30M116 158v30M142 158v30M168 158v30M194 158v30M220 158v30" stroke="#22190F" stroke-width="1.5"/>
+ <rect x="80" y="198" width="46" height="54" fill="url(#h2)" stroke="#22190F" stroke-width="2.2"/>
+ <rect x="86" y="204" width="34" height="18" fill="#22190F" opacity=".55"/>
+ <circle cx="118" cy="228" r="2.6" fill="#22190F"/>
+ <rect x="142" y="198" width="76" height="44" fill="url(#hx1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
+ <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
+ <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn"></span><span class="sn"></span></div></div>
+             <span class="loosenote script slipnote">still yours, later</span></div>
+      <div class="footnote"><div class="fnrule"></div>
+        <p><b>A missed day.</b> The card keeps its name and moves to the end of the sequence. It is never marked missed, and nothing goes red. The only visible cost of a missed day is that the set finishes a little later. Two missed days in a row and it is worth halving the next one so coming back is cheap. That is a suggestion, not a rule: nothing on this page enforces it, and nothing counts against you.</p>
+      </div>
+    </div>
+  </div>
+  <div class="two" style="margin-top:3vh">
+    <div class="blk"><h3>Day cards</h3><ul>
+      <li>One per day. Each one is named for the thing it produces, not the date.</li>
+      <li>A card fills when the day's artifact exists at a link and you answered one "why" question about it at the evening check-in.</li>
+      <li>Working without a pushable artifact does not earn the card, and that is on purpose.</li></ul></div>
+    <div class="blk"><h3>Project cards</h3><ul>
+      <li>Five in the month, and they are the rare ones. A project card needs all four.</li>
+      <li>The live link loads. The README lets a stranger say what it does. The repo is pushed with commits spread across the days it took.</li>
+      <li>You answer five random "why is this here" questions about the code without looking. One may be "I do not know, and here is how I would find out". That counts.</li></ul></div>
+    <div class="blk"><h3>Proof cards</h3><ul>
+      <li>Six of them, and they cannot be claimed.</li>
+      <li>First deploy. First secret handled correctly. First data model. First outside API. First agent with tools. First thing a stranger used.</li>
+      <li>They are recognised at the check-in by naming the evidence, which is why they are the ones worth having.</li></ul></div>
+    <div class="blk"><h3>What the set is not</h3><ul>
+      <li>There is no card for applying to a job, and no streak.</li>
+      <li>Rejection is the market, not your work, and nothing here should subtract because of it.</li>
+      <li>Nothing rewards attendance. The card is earned by the artifact.</li></ul></div>
+  </div></div>
+  <div id="setDemo" hidden>
+  <div class="spread2">
+    <div class="side">
+      <div class="leafhead"><span class="t">The plates</span><span class="n">five project cards</span></div>
+      <div class="plates" style="margin-top:1.4vh"><div class="prow earned" data-plate="shopfront">
+    <div class="pnum">I</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h21" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h31" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx1" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg1" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="1" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg1)">
+ <path d="M24 252H276" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M24 258H276" stroke="#22190F" stroke-width="1"/>
+ <rect x="64" y="112" width="172" height="140" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="226" y="112" width="10" height="140" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="52" y="98" width="196" height="16" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="56" y="114" width="188" height="4" fill="#22190F"/>
+ <rect x="84" y="126" width="132" height="26" fill="url(#h2)" stroke="#22190F" stroke-width="2"/>
+ <path d="M92 134H208M92 141H180" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M64 158H236L231 188H69Z" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M69 188q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M90 158v30M116 158v30M142 158v30M168 158v30M194 158v30M220 158v30" stroke="#22190F" stroke-width="1.5"/>
+ <rect x="80" y="198" width="46" height="54" fill="url(#h2)" stroke="#22190F" stroke-width="2.2"/>
+ <rect x="86" y="204" width="34" height="18" fill="#22190F" opacity=".55"/>
+ <circle cx="118" cy="228" r="2.6" fill="#22190F"/>
+ <rect x="142" y="198" width="76" height="44" fill="url(#hx1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
+ <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
+ <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg></div></div>
+    <div class="meta"><div class="nm">The Shopfront</div><div class="pr">Deploy, git, HTML and CSS, a URL he owns.</div>
+      <div class="pr2">days 1–4 · 4 day cards</div>
+      <div class="pfill"><i class="fill" style="width:100%"></i></div></div>
+    <div class="st"><span class="foildot"></span>plate earned</div>
+  </div><div class="prow " data-plate="reader">
+    <div class="pnum">II</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h22" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h32" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx2" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg2" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg2)">
+ <path d="M150 200c-34-13-62-9-96 6v46c34-15 62-19 96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200c34-13 62-9 96 6v46c-34-15-62-19-96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200v52" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M68 220h66M68 229h66M68 238h48M166 220h66M166 229h66M166 238h48" stroke="#22190F" stroke-width="1.3"/>
+ <path d="M54 214h-14M54 226h-18" stroke="#22190F" stroke-width="1.2"/>
+ <circle cx="186" cy="132" r="38" fill="url(#hx2)" stroke="#22190F" stroke-width="3"/>
+ <circle cx="186" cy="132" r="38" fill="#F7F0DE" opacity=".6"/>
+ <circle cx="186" cy="132" r="30" stroke="#22190F" stroke-width="1"/>
+ <path d="M163 116q9-9 20-11" stroke="#F7F0DE" stroke-width="5" opacity=".95"/>
+ <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
+ <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
+ <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
+</g></svg></div></div>
+    <div class="meta"><div class="nm">The Reader</div><div class="pr">API keys and environment variables, cost per call, error handling, a real server-side call, prompt and context discipline.</div>
+      <div class="pr2">days 5–9 · 5 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div><div class="prow " data-plate="tracker">
+    <div class="pnum">III</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h23" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h33" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx3" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg3" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg3)">
+ <rect x="68" y="84" width="164" height="156" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="68" y="84" width="18" height="156" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M86 84v156" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="96" y="94" width="126" height="16" fill="#22190F" opacity=".82"/>
+ <path d="M96 126h126M96 141h126M96 156h126M96 171h126M96 186h126M96 201h126M96 216h126" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M158 122v102" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M104 133h30M104 148h22M104 163h34M104 178h26M104 193h30M104 208h18" stroke="#22190F" stroke-width="2.4"/>
+ <g transform="rotate(-12 186 200)">
+   <ellipse cx="186" cy="200" rx="52" ry="27" stroke="#22190F" stroke-width="2.8"/>
+   <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
+   <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
+ </g>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg></div></div>
+    <div class="meta"><div class="nm">The Tracker</div><div class="pr">Data model, auth, persistence, CRUD, validation, what happens when two people write at once.</div>
+      <div class="pr2">days 10–14 · 5 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div><div class="prow " data-plate="watcher">
+    <div class="pnum">IV</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg></div></div>
+    <div class="meta"><div class="nm">The Watcher</div><div class="pr">Background jobs, scheduling, external APIs, idempotency, logging, recovery.</div>
+      <div class="pr2">days 15–20 · 6 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div><div class="prow " data-plate="agent">
+    <div class="pnum">V</div>
+    <div class="thumb"><div><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg></div></div>
+    <div class="meta"><div class="nm">The Agent</div><div class="pr">Tool calling, MCP, orchestration, evaluation, guardrails, cost control.</div>
+      <div class="pr2">days 21–27 · 7 day cards</div>
+      <div class="pfill"><i class="fill" style="width:0%"></i></div></div>
+    <div class="st">four proofs</div>
+  </div></div>
+      <div class="band">
+        <div class="grp"><div class="lbl">Proof chips · six, and they cannot be claimed</div>
+          <div class="chips"><div class="chip on" data-chip="0" data-days="1">1</div><div class="chip " data-chip="1" data-days="5">·</div><div class="chip " data-chip="2" data-days="10">·</div><div class="chip " data-chip="3" data-days="15">·</div><div class="chip " data-chip="4" data-days="22">·</div><div class="chip " data-chip="5" data-days="7">·</div></div>
+          <div class="lbl" style="margin-top:.8vh;color:var(--ink2)">a chip unlocks by finishing the day that proves it</div></div>
+        <div class="grp"><div class="lbl">Pins · three, the only thing that can be taken away</div>
+          <div class="pins"><div class="pin " data-pin="1">ready · The Shopfront</div><div class="pin locked" data-pin="2">needs a plate</div><div class="pin locked" data-pin="3">needs a plate</div></div>
+          <div class="lbl" style="margin-top:.8vh;color:var(--ink2)">a pin needs a plate behind it</div></div>
+      </div>
+    </div>
+    <div class="side">
+      <div class="leafhead"><span class="t">The set</span><span class="n">thirty day cards</span></div>
+      <div class="sheetwrap"><div class="sheet"><div class="cell"><div class="stamp earned " data-cell="1"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h21" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h31" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx1" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg1" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="1" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg1)">
+ <path d="M24 252H276" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M24 258H276" stroke="#22190F" stroke-width="1"/>
+ <rect x="64" y="112" width="172" height="140" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="226" y="112" width="10" height="140" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="52" y="98" width="196" height="16" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="56" y="114" width="188" height="4" fill="#22190F"/>
+ <rect x="84" y="126" width="132" height="26" fill="url(#h2)" stroke="#22190F" stroke-width="2"/>
+ <path d="M92 134H208M92 141H180" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M64 158H236L231 188H69Z" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M69 188q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M90 158v30M116 158v30M142 158v30M168 158v30M194 158v30M220 158v30" stroke="#22190F" stroke-width="1.5"/>
+ <rect x="80" y="198" width="46" height="54" fill="url(#h2)" stroke="#22190F" stroke-width="2.2"/>
+ <rect x="86" y="204" width="34" height="18" fill="#22190F" opacity=".55"/>
+ <circle cx="118" cy="228" r="2.6" fill="#22190F"/>
+ <rect x="142" y="198" width="76" height="44" fill="url(#hx1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
+ <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
+ <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">01</span><span class="sn">The Link</span><span class="dt">23·12</span></div></div></div><div class="cell"><div class="stamp earned " data-cell="2"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h21" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h31" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx1" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg1" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="1" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg1)">
+ <path d="M24 252H276" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M24 258H276" stroke="#22190F" stroke-width="1"/>
+ <rect x="64" y="112" width="172" height="140" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="226" y="112" width="10" height="140" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="52" y="98" width="196" height="16" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="56" y="114" width="188" height="4" fill="#22190F"/>
+ <rect x="84" y="126" width="132" height="26" fill="url(#h2)" stroke="#22190F" stroke-width="2"/>
+ <path d="M92 134H208M92 141H180" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M64 158H236L231 188H69Z" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M69 188q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M90 158v30M116 158v30M142 158v30M168 158v30M194 158v30M220 158v30" stroke="#22190F" stroke-width="1.5"/>
+ <rect x="80" y="198" width="46" height="54" fill="url(#h2)" stroke="#22190F" stroke-width="2.2"/>
+ <rect x="86" y="204" width="34" height="18" fill="#22190F" opacity=".55"/>
+ <circle cx="118" cy="228" r="2.6" fill="#22190F"/>
+ <rect x="142" y="198" width="76" height="44" fill="url(#hx1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
+ <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
+ <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">02</span><span class="sn">The Shopfront</span><span class="dt">24·12</span></div></div></div><div class="cell"><div class="stamp  void" data-cell="3"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h21" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h31" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx1" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg1" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="1" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg1)">
+ <path d="M24 252H276" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M24 258H276" stroke="#22190F" stroke-width="1"/>
+ <rect x="64" y="112" width="172" height="140" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="226" y="112" width="10" height="140" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="52" y="98" width="196" height="16" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="56" y="114" width="188" height="4" fill="#22190F"/>
+ <rect x="84" y="126" width="132" height="26" fill="url(#h2)" stroke="#22190F" stroke-width="2"/>
+ <path d="M92 134H208M92 141H180" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M64 158H236L231 188H69Z" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M69 188q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M90 158v30M116 158v30M142 158v30M168 158v30M194 158v30M220 158v30" stroke="#22190F" stroke-width="1.5"/>
+ <rect x="80" y="198" width="46" height="54" fill="url(#h2)" stroke="#22190F" stroke-width="2.2"/>
+ <rect x="86" y="204" width="34" height="18" fill="#22190F" opacity=".55"/>
+ <circle cx="118" cy="228" r="2.6" fill="#22190F"/>
+ <rect x="142" y="198" width="76" height="44" fill="url(#hx1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
+ <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
+ <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">03</span><span class="sn">The Storefront</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp earned " data-cell="4"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h21" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h31" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx1" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg1" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="1" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg1)">
+ <path d="M24 252H276" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M24 258H276" stroke="#22190F" stroke-width="1"/>
+ <rect x="64" y="112" width="172" height="140" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="226" y="112" width="10" height="140" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="52" y="98" width="196" height="16" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <rect x="56" y="114" width="188" height="4" fill="#22190F"/>
+ <rect x="84" y="126" width="132" height="26" fill="url(#h2)" stroke="#22190F" stroke-width="2"/>
+ <path d="M92 134H208M92 141H180" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M64 158H236L231 188H69Z" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M69 188q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0q8 9 16 0" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M90 158v30M116 158v30M142 158v30M168 158v30M194 158v30M220 158v30" stroke="#22190F" stroke-width="1.5"/>
+ <rect x="80" y="198" width="46" height="54" fill="url(#h2)" stroke="#22190F" stroke-width="2.2"/>
+ <rect x="86" y="204" width="34" height="18" fill="#22190F" opacity=".55"/>
+ <circle cx="118" cy="228" r="2.6" fill="#22190F"/>
+ <rect x="142" y="198" width="76" height="44" fill="url(#hx1)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M180 198v44M142 220h76" stroke="#22190F" stroke-width="2"/>
+ <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
+ <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">04</span><span class="sn">By Hand</span><span class="dt">26·12</span></div></div></div><div class="cell"><div class="stamp  " data-cell="5"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h22" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h32" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx2" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg2" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg2)">
+ <path d="M150 200c-34-13-62-9-96 6v46c34-15 62-19 96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200c34-13 62-9 96 6v46c-34-15-62-19-96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200v52" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M68 220h66M68 229h66M68 238h48M166 220h66M166 229h66M166 238h48" stroke="#22190F" stroke-width="1.3"/>
+ <path d="M54 214h-14M54 226h-18" stroke="#22190F" stroke-width="1.2"/>
+ <circle cx="186" cy="132" r="38" fill="url(#hx2)" stroke="#22190F" stroke-width="3"/>
+ <circle cx="186" cy="132" r="38" fill="#F7F0DE" opacity=".6"/>
+ <circle cx="186" cy="132" r="30" stroke="#22190F" stroke-width="1"/>
+ <path d="M163 116q9-9 20-11" stroke="#F7F0DE" stroke-width="5" opacity=".95"/>
+ <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
+ <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
+ <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
+</g></svg><span class="dn">05</span><span class="sn">The Key</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="6"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h22" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h32" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx2" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg2" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg2)">
+ <path d="M150 200c-34-13-62-9-96 6v46c34-15 62-19 96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200c34-13 62-9 96 6v46c-34-15-62-19-96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200v52" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M68 220h66M68 229h66M68 238h48M166 220h66M166 229h66M166 238h48" stroke="#22190F" stroke-width="1.3"/>
+ <path d="M54 214h-14M54 226h-18" stroke="#22190F" stroke-width="1.2"/>
+ <circle cx="186" cy="132" r="38" fill="url(#hx2)" stroke="#22190F" stroke-width="3"/>
+ <circle cx="186" cy="132" r="38" fill="#F7F0DE" opacity=".6"/>
+ <circle cx="186" cy="132" r="30" stroke="#22190F" stroke-width="1"/>
+ <path d="M163 116q9-9 20-11" stroke="#F7F0DE" stroke-width="5" opacity=".95"/>
+ <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
+ <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
+ <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
+</g></svg><span class="dn">06</span><span class="sn">The Reader v1</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="7"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h22" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h32" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx2" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg2" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg2)">
+ <path d="M150 200c-34-13-62-9-96 6v46c34-15 62-19 96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200c34-13 62-9 96 6v46c-34-15-62-19-96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200v52" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M68 220h66M68 229h66M68 238h48M166 220h66M166 229h66M166 238h48" stroke="#22190F" stroke-width="1.3"/>
+ <path d="M54 214h-14M54 226h-18" stroke="#22190F" stroke-width="1.2"/>
+ <circle cx="186" cy="132" r="38" fill="url(#hx2)" stroke="#22190F" stroke-width="3"/>
+ <circle cx="186" cy="132" r="38" fill="#F7F0DE" opacity=".6"/>
+ <circle cx="186" cy="132" r="30" stroke="#22190F" stroke-width="1"/>
+ <path d="M163 116q9-9 20-11" stroke="#F7F0DE" stroke-width="5" opacity=".95"/>
+ <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
+ <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
+ <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
+</g></svg><span class="dn">07</span><span class="sn">The Reader ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="8"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h22" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h32" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx2" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg2" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg2)">
+ <path d="M150 200c-34-13-62-9-96 6v46c34-15 62-19 96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200c34-13 62-9 96 6v46c-34-15-62-19-96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200v52" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M68 220h66M68 229h66M68 238h48M166 220h66M166 229h66M166 238h48" stroke="#22190F" stroke-width="1.3"/>
+ <path d="M54 214h-14M54 226h-18" stroke="#22190F" stroke-width="1.2"/>
+ <circle cx="186" cy="132" r="38" fill="url(#hx2)" stroke="#22190F" stroke-width="3"/>
+ <circle cx="186" cy="132" r="38" fill="#F7F0DE" opacity=".6"/>
+ <circle cx="186" cy="132" r="30" stroke="#22190F" stroke-width="1"/>
+ <path d="M163 116q9-9 20-11" stroke="#F7F0DE" stroke-width="5" opacity=".95"/>
+ <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
+ <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
+ <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
+</g></svg><span class="dn">08</span><span class="sn">The Wall</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="9"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h12" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h22" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h32" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx2" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg2" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg2)">
+ <path d="M150 200c-34-13-62-9-96 6v46c34-15 62-19 96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200c34-13 62-9 96 6v46c-34-15-62-19-96-6z" fill="url(#h1)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 200v52" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M68 220h66M68 229h66M68 238h48M166 220h66M166 229h66M166 238h48" stroke="#22190F" stroke-width="1.3"/>
+ <path d="M54 214h-14M54 226h-18" stroke="#22190F" stroke-width="1.2"/>
+ <circle cx="186" cy="132" r="38" fill="url(#hx2)" stroke="#22190F" stroke-width="3"/>
+ <circle cx="186" cy="132" r="38" fill="#F7F0DE" opacity=".6"/>
+ <circle cx="186" cy="132" r="30" stroke="#22190F" stroke-width="1"/>
+ <path d="M163 116q9-9 20-11" stroke="#F7F0DE" stroke-width="5" opacity=".95"/>
+ <path d="M212 160l26 27" stroke="#22190F" stroke-width="6.5"/>
+ <path d="M212 160l26 27" stroke="#F7F0DE" stroke-width="2" opacity=".55"/>
+ <path d="M148 150c-12-4-24-4-34 0M148 150c-4-10 2-18 12-20" stroke="#22190F" stroke-width="1.6"/>
+</g></svg><span class="dn">09</span><span class="sn">The Bill</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="10"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h23" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h33" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx3" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg3" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg3)">
+ <rect x="68" y="84" width="164" height="156" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="68" y="84" width="18" height="156" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M86 84v156" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="96" y="94" width="126" height="16" fill="#22190F" opacity=".82"/>
+ <path d="M96 126h126M96 141h126M96 156h126M96 171h126M96 186h126M96 201h126M96 216h126" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M158 122v102" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M104 133h30M104 148h22M104 163h34M104 178h26M104 193h30M104 208h18" stroke="#22190F" stroke-width="2.4"/>
+ <g transform="rotate(-12 186 200)">
+   <ellipse cx="186" cy="200" rx="52" ry="27" stroke="#22190F" stroke-width="2.8"/>
+   <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
+   <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
+ </g>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">10</span><span class="sn">The Table</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="11"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h23" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h33" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx3" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg3" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg3)">
+ <rect x="68" y="84" width="164" height="156" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="68" y="84" width="18" height="156" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M86 84v156" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="96" y="94" width="126" height="16" fill="#22190F" opacity=".82"/>
+ <path d="M96 126h126M96 141h126M96 156h126M96 171h126M96 186h126M96 201h126M96 216h126" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M158 122v102" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M104 133h30M104 148h22M104 163h34M104 178h26M104 193h30M104 208h18" stroke="#22190F" stroke-width="2.4"/>
+ <g transform="rotate(-12 186 200)">
+   <ellipse cx="186" cy="200" rx="52" ry="27" stroke="#22190F" stroke-width="2.8"/>
+   <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
+   <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
+ </g>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">11</span><span class="sn">The Shape</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="12"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h23" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h33" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx3" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg3" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg3)">
+ <rect x="68" y="84" width="164" height="156" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="68" y="84" width="18" height="156" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M86 84v156" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="96" y="94" width="126" height="16" fill="#22190F" opacity=".82"/>
+ <path d="M96 126h126M96 141h126M96 156h126M96 171h126M96 186h126M96 201h126M96 216h126" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M158 122v102" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M104 133h30M104 148h22M104 163h34M104 178h26M104 193h30M104 208h18" stroke="#22190F" stroke-width="2.4"/>
+ <g transform="rotate(-12 186 200)">
+   <ellipse cx="186" cy="200" rx="52" ry="27" stroke="#22190F" stroke-width="2.8"/>
+   <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
+   <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
+ </g>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">12</span><span class="sn">The Door</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="13"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h23" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h33" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx3" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg3" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg3)">
+ <rect x="68" y="84" width="164" height="156" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="68" y="84" width="18" height="156" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M86 84v156" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="96" y="94" width="126" height="16" fill="#22190F" opacity=".82"/>
+ <path d="M96 126h126M96 141h126M96 156h126M96 171h126M96 186h126M96 201h126M96 216h126" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M158 122v102" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M104 133h30M104 148h22M104 163h34M104 178h26M104 193h30M104 208h18" stroke="#22190F" stroke-width="2.4"/>
+ <g transform="rotate(-12 186 200)">
+   <ellipse cx="186" cy="200" rx="52" ry="27" stroke="#22190F" stroke-width="2.8"/>
+   <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
+   <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
+ </g>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">13</span><span class="sn">The Form</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="14"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h13" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h23" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h33" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx3" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg3" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg3)">
+ <rect x="68" y="84" width="164" height="156" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="68" y="84" width="18" height="156" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M86 84v156" stroke="#22190F" stroke-width="1.6"/>
+ <rect x="96" y="94" width="126" height="16" fill="#22190F" opacity=".82"/>
+ <path d="M96 126h126M96 141h126M96 156h126M96 171h126M96 186h126M96 201h126M96 216h126" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M158 122v102" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M104 133h30M104 148h22M104 163h34M104 178h26M104 193h30M104 208h18" stroke="#22190F" stroke-width="2.4"/>
+ <g transform="rotate(-12 186 200)">
+   <ellipse cx="186" cy="200" rx="52" ry="27" stroke="#22190F" stroke-width="2.8"/>
+   <ellipse cx="186" cy="200" rx="43" ry="19" stroke="#22190F" stroke-width="1.1"/>
+   <path d="M172 202h28M180 194h12M180 210h12" stroke="#22190F" stroke-width="1.6"/>
+ </g>
+ <path d="M214 240v18l-9-6-9 6v-18" fill="url(#h3)" stroke="#22190F" stroke-width="2"/></g></svg><span class="dn">14</span><span class="sn">The Tracker ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="15"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">15</span><span class="sn">The Outside</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="16"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">16</span><span class="sn">The Clock</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="17"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">17</span><span class="sn">The Duplicate</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="18"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">18</span><span class="sn">The Silence</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="19"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">19</span><span class="sn">The Lie</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="20"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h14" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h24" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h34" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx4" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg4" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg4)">
+ <path d="M28 254c34-14 66-4 96-12 30-8 58-6 84 4 20 8 44 6 64 8" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M40 262c32-10 60-4 88-10 28-6 56-4 80 4 18 6 40 4 58 6" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M118 240l10-142h44l10 142z" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <path d="M128 98h44l2 22h-48z" fill="url(#h3)"/>
+ <path d="M126 140h48l2 20h-52z" fill="url(#h3)"/>
+ <path d="M124 182h52l2 20h-56z" fill="url(#h3)"/>
+ <rect x="118" y="86" width="64" height="12" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M118 86v-12M182 86v-12" stroke="#22190F" stroke-width="2"/>
+ <rect x="132" y="58" width="36" height="28" fill="url(#hx4)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M132 72h36" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M126 58l24-16 24 16z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M150 42v-10" stroke="#22190F" stroke-width="2.4"/>
+ <circle cx="150" cy="30" r="3" fill="#22190F"/>
+ <path d="M168 64l96-30v22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M168 82l96 22v-22z" fill="url(#h2)" opacity=".9" stroke="#22190F" stroke-width="1.6"/>
+ <path d="M132 64l-44-22v16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/>
+ <path d="M132 82l-44 16v-16z" fill="url(#h2)" opacity=".55" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">20</span><span class="sn">The Watcher ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="21"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">21</span><span class="sn">The Tool</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="22"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">22</span><span class="sn">The First Loop</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="23"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">23</span><span class="sn">The Choice</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="24"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">24</span><span class="sn">The Guardrails</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="25"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">25</span><span class="sn">The Cases</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="26"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">26</span><span class="sn">The Cost</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="27"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h15" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h25" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h35" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx5" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg5" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg5)">
+ <rect x="112" y="244" width="76" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="2.2"/>
+ <path d="M128 214l-6 30M172 214l6 30" stroke="#22190F" stroke-width="5"/>
+ <rect x="106" y="130" width="88" height="86" rx="3" fill="url(#h1)" stroke="#22190F" stroke-width="2.6"/>
+ <rect x="170" y="130" width="24" height="86" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <rect x="120" y="148" width="50" height="30" fill="#F7F0DE" stroke="#22190F" stroke-width="2"/>
+ <path d="M126 157h38M126 164h30M126 171h20" stroke="#22190F" stroke-width="1.6"/>
+ <circle cx="112" cy="136" r="2.6" fill="#22190F"/><circle cx="188" cy="136" r="2.6" fill="#22190F"/>
+ <circle cx="112" cy="210" r="2.6" fill="#22190F"/><circle cx="188" cy="210" r="2.6" fill="#22190F"/>
+ <circle cx="150" cy="110" r="17" fill="url(#h2)" stroke="#22190F" stroke-width="2.6"/>
+ <circle cx="150" cy="110" r="6" fill="#22190F"/>
+ <path d="M150 93v-11" stroke="#22190F" stroke-width="2.4"/><circle cx="150" cy="79" r="3.4" fill="#22190F"/>
+ <path d="M106 148l-24 22-4 22" stroke="#22190F" stroke-width="5"/>
+ <path d="M78 190l-10 22 10 6 10-22z" fill="url(#h3)" stroke="#22190F" stroke-width="2"/>
+ <path d="M68 212q-12 4-10 14t14 8" stroke="#22190F" stroke-width="4"/>
+ <path d="M194 148l24 22 4 22" stroke="#22190F" stroke-width="5"/>
+ <g transform="translate(222 198)">
+   <circle r="13" fill="url(#h1)" stroke="#22190F" stroke-width="2.2"/>
+   <circle r="5" fill="#F7F0DE" stroke="#22190F" stroke-width="1.6"/>
+   <path d="M0 -19v6M0 19v-6M-19 0h6M19 0h-6M-13 -13l4 4M13 13l-4-4M13 -13l-4 4M-13 13l4-4" stroke="#22190F" stroke-width="3"/>
+ </g>
+ <path d="M96 232h108" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">27</span><span class="sn">The Agent ships</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="28"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h16" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h26" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h36" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx6" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg6" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="6" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg6)">
+ <path d="M20 268H280" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M46 200 L254 200 L242 262 L58 262 Z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M52 214H248" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M74 262 L86 244 M226 262 L214 244" stroke="#22190F" stroke-width="1.6"/>
+ <g>
+  <g transform="rotate(-7 92 246)"><rect x="76" y="132" width="34" height="112" fill="url(#h2)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(-3.5 130 246)"><rect x="114" y="124" width="34" height="120" fill="url(#h1)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(0 168 246)"><rect x="152" y="118" width="34" height="126" fill="url(#h2)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(3.5 206 246)"><rect x="190" y="124" width="34" height="120" fill="url(#h1)" stroke="#22190F" stroke-width="2"/></g>
+ </g>
+ <g>
+  <rect x="196" y="104" width="76" height="140" fill="url(#hx1)" stroke="#22190F" stroke-width="2.6"/>
+  <rect x="206" y="116" width="56" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+  <circle cx="216" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="234" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="252" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="225" cy="164" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="243" cy="164" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <path d="M210 186H258M210 196H246M210 206H252M210 216H238" stroke="#22190F" stroke-width="1.6"/>
+  <path d="M210 228H258" stroke="#22190F" stroke-width="2.4"/>
+ </g>
+</g></svg><span class="dn">28</span><span class="sn">The Cull</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="29"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h16" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h26" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h36" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx6" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg6" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="6" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg6)">
+ <path d="M20 268H280" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M46 200 L254 200 L242 262 L58 262 Z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M52 214H248" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M74 262 L86 244 M226 262 L214 244" stroke="#22190F" stroke-width="1.6"/>
+ <g>
+  <g transform="rotate(-7 92 246)"><rect x="76" y="132" width="34" height="112" fill="url(#h2)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(-3.5 130 246)"><rect x="114" y="124" width="34" height="120" fill="url(#h1)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(0 168 246)"><rect x="152" y="118" width="34" height="126" fill="url(#h2)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(3.5 206 246)"><rect x="190" y="124" width="34" height="120" fill="url(#h1)" stroke="#22190F" stroke-width="2"/></g>
+ </g>
+ <g>
+  <rect x="196" y="104" width="76" height="140" fill="url(#hx1)" stroke="#22190F" stroke-width="2.6"/>
+  <rect x="206" y="116" width="56" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+  <circle cx="216" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="234" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="252" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="225" cy="164" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="243" cy="164" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <path d="M210 186H258M210 196H246M210 206H252M210 216H238" stroke="#22190F" stroke-width="1.6"/>
+  <path d="M210 228H258" stroke="#22190F" stroke-width="2.4"/>
+ </g>
+</g></svg><span class="dn">29</span><span class="sn">The Demo</span><span class="dt"></span></div></div></div><div class="cell"><div class="stamp  " data-cell="30"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
+  <pattern id="h16" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
+  </pattern>
+  <pattern id="h26" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <line x1="0" y1="0" x2="0" y2="3.2" stroke="#22190F" stroke-width=".9"/>
+  </pattern>
+  <pattern id="h36" width="1.9" height="1.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.9" stroke="#22190F" stroke-width="1.05"/>
+  </pattern>
+  <pattern id="hx6" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4.2M0 0V4.2" stroke="#22190F" stroke-width=".8"/>
+  </pattern>
+  <filter id="rg6" x="-8%" y="-8%" width="116%" height="116%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="6" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs><g filter="url(#rg6)">
+ <path d="M20 268H280" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M46 200 L254 200 L242 262 L58 262 Z" fill="url(#h3)" stroke="#22190F" stroke-width="2.4"/>
+ <path d="M52 214H248" stroke="#22190F" stroke-width="1.4"/>
+ <path d="M74 262 L86 244 M226 262 L214 244" stroke="#22190F" stroke-width="1.6"/>
+ <g>
+  <g transform="rotate(-7 92 246)"><rect x="76" y="132" width="34" height="112" fill="url(#h2)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(-3.5 130 246)"><rect x="114" y="124" width="34" height="120" fill="url(#h1)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(0 168 246)"><rect x="152" y="118" width="34" height="126" fill="url(#h2)" stroke="#22190F" stroke-width="2"/></g>
+  <g transform="rotate(3.5 206 246)"><rect x="190" y="124" width="34" height="120" fill="url(#h1)" stroke="#22190F" stroke-width="2"/></g>
+ </g>
+ <g>
+  <rect x="196" y="104" width="76" height="140" fill="url(#hx1)" stroke="#22190F" stroke-width="2.6"/>
+  <rect x="206" y="116" width="56" height="10" fill="url(#h3)" stroke="#22190F" stroke-width="1.6"/>
+  <circle cx="216" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="234" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="252" cy="146" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="225" cy="164" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <circle cx="243" cy="164" r="4.6" stroke="#22190F" stroke-width="2"/>
+  <path d="M210 186H258M210 196H246M210 206H252M210 216H238" stroke="#22190F" stroke-width="1.6"/>
+  <path d="M210 228H258" stroke="#22190F" stroke-width="2.4"/>
+ </g>
+</g></svg><span class="dn">30</span><span class="sn">The Set</span><span class="dt"></span></div></div></div></div></div>
+      <div class="loose"><div class="stamp earned void"><div class="si"><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs>
   <pattern id="h11" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width="3.6" height="3.6" fill="none"/><line x1="0" y1="0" x2="0" y2="3.6" stroke="#22190F" stroke-width=".95"/>
   </pattern>
@@ -1536,9 +2860,9 @@
  <path d="M142 198h76v44h-76z" fill="url(#h1)" opacity=".35"/>
  <path d="M64 252h172" stroke="#22190F" stroke-width="2.4"/>
  <path d="M74 246h152" stroke="#22190F" stroke-width="1.2"/></g></svg><span class="dn">03</span><span class="sn">The Storefront</span></div></div>
-        <span class="loosenote script">still yours, later</span></div>
+             <span class="loosenote script">still yours, later</span></div>
       <div class="footnote"><div class="fnrule"></div>
-        <p><b>A missed day.</b> The card keeps its name and moves to the end of the sequence. It is never marked missed, and nothing goes red. The only visible cost of a missed day is that the set finishes a little later. Two missed days in a row and the next day is halved, so coming back is cheap.</p>
+        <p><b>A missed day.</b> The card keeps its name and moves to the end of the sequence. It is never marked missed, and nothing goes red. The only visible cost of a missed day is that the set finishes a little later. Two missed days in a row and it is worth halving the next one so coming back is cheap. That is a suggestion, not a rule: nothing on this page enforces it, and nothing counts against you.</p>
       </div>
     </div>
   </div>
@@ -1559,7 +2883,7 @@
       <li>There is no card for applying to a job, and no streak.</li>
       <li>Rejection is the market, not your work, and nothing here should subtract because of it.</li>
       <li>Nothing rewards attendance. The card is earned by the artifact.</li></ul></div>
-  </div>
+  </div></div>
 </div></section>
 
 <section class="sec" id="route"><div class="leafblock">
@@ -1571,187 +2895,277 @@
           <div class="pname">The Shopfront</div>
           <div class="prange">days 1–4</div>
           <div class="pcount">4 day cards, then the plate</div></div>
-        <div class="daygrid" style="--cols:4"><a class="dcard " href="day-01.html">
-    <span class="dn2">Day 01</span>
-    <span class="dnm">The Link</span>
-    <span class="dcap">I can put a page on the internet and send someone the link.</span>
-    <span class="dfoot2"><span class="ddate">Wed 23 Dec</span><span class="dres">4 links</span></span>
-  </a><a class="dcard " href="day-02.html">
-    <span class="dn2">Day 02</span>
-    <span class="dnm">The Shopfront</span>
-    <span class="dcap">My page says who I am in ten seconds, and I know which file does what.</span>
-    <span class="dfoot2"><span class="ddate">Thu 24 Dec</span><span class="dres">4 links</span></span>
-  </a><a class="dcard half" href="day-03.html">
-    <span class="dn2">Day 03</span>
-    <span class="dnm">The Storefront</span>
-    <span class="dcap">My GitHub looks deliberate, and my resume is pointed at the roles I actually want.</span>
-    <span class="dfoot2"><span class="ddate">Fri 25 Dec</span><span class="dres">4 links</span></span>
-  </a><a class="dcard " href="day-04.html">
-    <span class="dn2">Day 04</span>
-    <span class="dnm">By Hand</span>
-    <span class="dcap">I can write forty lines myself, and I can explain every one of them.</span>
-    <span class="dfoot2"><span class="ddate">Sat 26 Dec</span><span class="dres">1 link</span></span>
-  </a></div>
+        <div class="daygrid" style="--cols:4"><div class="dcard " data-day="1">
+    <a class="dl" href="day-01.html">
+      <span class="dn2">Day 01</span>
+      <span class="dnm">The Link</span>
+      <span class="dcap">I can put a page on the internet and send someone the link.</span>
+      <span class="dfoot2"><span class="ddate">Wed 23 Dec</span><span class="dres">4 links</span></span>
+    </a>
+    <button class="stick" data-stick="1" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="2">
+    <a class="dl" href="day-02.html">
+      <span class="dn2">Day 02</span>
+      <span class="dnm">The Shopfront</span>
+      <span class="dcap">My page says who I am in ten seconds, and I know which file does what.</span>
+      <span class="dfoot2"><span class="ddate">Thu 24 Dec</span><span class="dres">4 links</span></span>
+    </a>
+    <button class="stick" data-stick="2" type="button">stick this card in</button>
+  </div><div class="dcard half" data-day="3">
+    <a class="dl" href="day-03.html">
+      <span class="dn2">Day 03</span>
+      <span class="dnm">The Storefront</span>
+      <span class="dcap">My GitHub looks deliberate, and my resume is pointed at the roles I actually want.</span>
+      <span class="dfoot2"><span class="ddate">Fri 25 Dec</span><span class="dres">4 links</span></span>
+    </a>
+    <button class="stick" data-stick="3" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="4">
+    <a class="dl" href="day-04.html">
+      <span class="dn2">Day 04</span>
+      <span class="dnm">By Hand</span>
+      <span class="dcap">I can write forty lines myself, and I can explain every one of them.</span>
+      <span class="dfoot2"><span class="ddate">Sat 26 Dec</span><span class="dres">1 link</span></span>
+    </a>
+    <button class="stick" data-stick="4" type="button">stick this card in</button>
+  </div></div>
       </div><div class="plateblock">
         <div class="pb-left"><div class="pnum2">II</div>
           <div class="pname">The Reader</div>
           <div class="prange">days 5–9</div>
           <div class="pcount">5 day cards, then the plate</div></div>
-        <div class="daygrid" style="--cols:5"><a class="dcard " href="day-05.html">
-    <span class="dn2">Day 05</span>
-    <span class="dnm">The Key</span>
-    <span class="dcap">I can call a model from my own code without leaking the key or the bill.</span>
-    <span class="dfoot2"><span class="ddate">Sun 27 Dec</span><span class="dres">4 links</span></span>
-  </a><a class="dcard " href="day-06.html">
-    <span class="dn2">Day 06</span>
-    <span class="dnm">The Reader v1</span>
-    <span class="dcap">I can turn a document into a structured answer, on purpose.</span>
-    <span class="dfoot2"><span class="ddate">Mon 28 Dec</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-07.html">
-    <span class="dn2">Day 07</span>
-    <span class="dnm">The Reader ships</span>
-    <span class="dcap">I have shipped a second real thing, and a stranger can run it.</span>
-    <span class="dfoot2"><span class="ddate">Tue 29 Dec</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-08.html">
-    <span class="dn2">Day 08</span>
-    <span class="dnm">The Wall</span>
-    <span class="dcap">I can find the real limit of my own tool and work around it.</span>
-    <span class="dfoot2"><span class="ddate">Wed 30 Dec</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-09.html">
-    <span class="dn2">Day 09</span>
-    <span class="dnm">The Bill</span>
-    <span class="dcap">I know what my tool costs per use and I can stop it running away.</span>
-    <span class="dfoot2"><span class="ddate">Thu 31 Dec</span><span class="dres">3 links</span></span>
-  </a></div>
+        <div class="daygrid" style="--cols:5"><div class="dcard " data-day="5">
+    <a class="dl" href="day-05.html">
+      <span class="dn2">Day 05</span>
+      <span class="dnm">The Key</span>
+      <span class="dcap">I can call a model from my own code without leaking the key or the bill.</span>
+      <span class="dfoot2"><span class="ddate">Sun 27 Dec</span><span class="dres">4 links</span></span>
+    </a>
+    <button class="stick" data-stick="5" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="6">
+    <a class="dl" href="day-06.html">
+      <span class="dn2">Day 06</span>
+      <span class="dnm">The Reader v1</span>
+      <span class="dcap">I can turn a document into a structured answer, on purpose.</span>
+      <span class="dfoot2"><span class="ddate">Mon 28 Dec</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="6" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="7">
+    <a class="dl" href="day-07.html">
+      <span class="dn2">Day 07</span>
+      <span class="dnm">The Reader ships</span>
+      <span class="dcap">I have shipped a second real thing, and a stranger can run it.</span>
+      <span class="dfoot2"><span class="ddate">Tue 29 Dec</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="7" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="8">
+    <a class="dl" href="day-08.html">
+      <span class="dn2">Day 08</span>
+      <span class="dnm">The Wall</span>
+      <span class="dcap">I can find the real limit of my own tool and work around it.</span>
+      <span class="dfoot2"><span class="ddate">Wed 30 Dec</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="8" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="9">
+    <a class="dl" href="day-09.html">
+      <span class="dn2">Day 09</span>
+      <span class="dnm">The Bill</span>
+      <span class="dcap">I know what my tool costs per use and I can stop it running away.</span>
+      <span class="dfoot2"><span class="ddate">Thu 31 Dec</span><span class="dres">3 links</span></span>
+    </a>
+    <button class="stick" data-stick="9" type="button">stick this card in</button>
+  </div></div>
       </div><div class="plateblock">
         <div class="pb-left"><div class="pnum2">III</div>
           <div class="pname">The Tracker</div>
           <div class="prange">days 10–14</div>
           <div class="pcount">5 day cards, then the plate</div></div>
-        <div class="daygrid" style="--cols:5"><a class="dcard half" href="day-10.html">
-    <span class="dn2">Day 10</span>
-    <span class="dnm">The Table</span>
-    <span class="dcap">I can store something and get it back, and I understand why that is hard.</span>
-    <span class="dfoot2"><span class="ddate">Fri 1 Jan</span><span class="dres">3 links</span></span>
-  </a><a class="dcard " href="day-11.html">
-    <span class="dn2">Day 11</span>
-    <span class="dnm">The Shape</span>
-    <span class="dcap">I can design a data model instead of one big table.</span>
-    <span class="dfoot2"><span class="ddate">Sat 2 Jan</span><span class="dres">4 links</span></span>
-  </a><a class="dcard " href="day-12.html">
-    <span class="dn2">Day 12</span>
-    <span class="dnm">The Door</span>
-    <span class="dcap">I can put a login in front of my own data and know what not to store.</span>
-    <span class="dfoot2"><span class="ddate">Sun 3 Jan</span><span class="dres">4 links</span></span>
-  </a><a class="dcard " href="day-13.html">
-    <span class="dn2">Day 13</span>
-    <span class="dnm">The Form</span>
-    <span class="dcap">I can build a form that people other than me can use.</span>
-    <span class="dfoot2"><span class="ddate">Mon 4 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-14.html">
-    <span class="dn2">Day 14</span>
-    <span class="dnm">The Tracker ships</span>
-    <span class="dcap">I have a deployed app with a database and a login, and I can defend it.</span>
-    <span class="dfoot2"><span class="ddate">Tue 5 Jan</span><span class="dres">2 links</span></span>
-  </a></div>
+        <div class="daygrid" style="--cols:5"><div class="dcard half" data-day="10">
+    <a class="dl" href="day-10.html">
+      <span class="dn2">Day 10</span>
+      <span class="dnm">The Table</span>
+      <span class="dcap">I can store something and get it back, and I understand why that is hard.</span>
+      <span class="dfoot2"><span class="ddate">Fri 1 Jan</span><span class="dres">3 links</span></span>
+    </a>
+    <button class="stick" data-stick="10" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="11">
+    <a class="dl" href="day-11.html">
+      <span class="dn2">Day 11</span>
+      <span class="dnm">The Shape</span>
+      <span class="dcap">I can design a data model instead of one big table.</span>
+      <span class="dfoot2"><span class="ddate">Sat 2 Jan</span><span class="dres">4 links</span></span>
+    </a>
+    <button class="stick" data-stick="11" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="12">
+    <a class="dl" href="day-12.html">
+      <span class="dn2">Day 12</span>
+      <span class="dnm">The Door</span>
+      <span class="dcap">I can put a login in front of my own data and know what not to store.</span>
+      <span class="dfoot2"><span class="ddate">Sun 3 Jan</span><span class="dres">4 links</span></span>
+    </a>
+    <button class="stick" data-stick="12" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="13">
+    <a class="dl" href="day-13.html">
+      <span class="dn2">Day 13</span>
+      <span class="dnm">The Form</span>
+      <span class="dcap">I can build a form that people other than me can use.</span>
+      <span class="dfoot2"><span class="ddate">Mon 4 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="13" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="14">
+    <a class="dl" href="day-14.html">
+      <span class="dn2">Day 14</span>
+      <span class="dnm">The Tracker ships</span>
+      <span class="dcap">I have a deployed app with a database and a login, and I can defend it.</span>
+      <span class="dfoot2"><span class="ddate">Tue 5 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="14" type="button">stick this card in</button>
+  </div></div>
       </div><div class="plateblock">
         <div class="pb-left"><div class="pnum2">IV</div>
           <div class="pname">The Watcher</div>
           <div class="prange">days 15–20</div>
           <div class="pcount">6 day cards, then the plate</div></div>
-        <div class="daygrid" style="--cols:6"><a class="dcard " href="day-15.html">
-    <span class="dn2">Day 15</span>
-    <span class="dnm">The Outside</span>
-    <span class="dcap">I can take data from a system I do not control.</span>
-    <span class="dfoot2"><span class="ddate">Wed 6 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-16.html">
-    <span class="dn2">Day 16</span>
-    <span class="dnm">The Clock</span>
-    <span class="dcap">I can make something happen without me being there.</span>
-    <span class="dfoot2"><span class="ddate">Thu 7 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-17.html">
-    <span class="dn2">Day 17</span>
-    <span class="dnm">The Duplicate</span>
-    <span class="dcap">I can make a job safe to run twice, which is the bug that ships in real systems.</span>
-    <span class="dfoot2"><span class="ddate">Fri 8 Jan</span><span class="dres">4 links</span></span>
-  </a><a class="dcard " href="day-18.html">
-    <span class="dn2">Day 18</span>
-    <span class="dnm">The Silence</span>
-    <span class="dcap">I know whether my job ran, without opening it.</span>
-    <span class="dfoot2"><span class="ddate">Sat 9 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-19.html">
-    <span class="dn2">Day 19</span>
-    <span class="dnm">The Lie</span>
-    <span class="dcap">I can make my system admit failure instead of pretending.</span>
-    <span class="dfoot2"><span class="ddate">Sun 10 Jan</span><span class="dres">1 link</span></span>
-  </a><a class="dcard " href="day-20.html">
-    <span class="dn2">Day 20</span>
-    <span class="dnm">The Watcher ships</span>
-    <span class="dcap">I have a fourth live system, and it runs without me.</span>
-    <span class="dfoot2"><span class="ddate">Mon 11 Jan</span><span class="dres">1 link</span></span>
-  </a></div>
+        <div class="daygrid" style="--cols:6"><div class="dcard " data-day="15">
+    <a class="dl" href="day-15.html">
+      <span class="dn2">Day 15</span>
+      <span class="dnm">The Outside</span>
+      <span class="dcap">I can take data from a system I do not control.</span>
+      <span class="dfoot2"><span class="ddate">Wed 6 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="15" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="16">
+    <a class="dl" href="day-16.html">
+      <span class="dn2">Day 16</span>
+      <span class="dnm">The Clock</span>
+      <span class="dcap">I can make something happen without me being there.</span>
+      <span class="dfoot2"><span class="ddate">Thu 7 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="16" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="17">
+    <a class="dl" href="day-17.html">
+      <span class="dn2">Day 17</span>
+      <span class="dnm">The Duplicate</span>
+      <span class="dcap">I can make a job safe to run twice, which is the bug that ships in real systems.</span>
+      <span class="dfoot2"><span class="ddate">Fri 8 Jan</span><span class="dres">4 links</span></span>
+    </a>
+    <button class="stick" data-stick="17" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="18">
+    <a class="dl" href="day-18.html">
+      <span class="dn2">Day 18</span>
+      <span class="dnm">The Silence</span>
+      <span class="dcap">I know whether my job ran, without opening it.</span>
+      <span class="dfoot2"><span class="ddate">Sat 9 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="18" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="19">
+    <a class="dl" href="day-19.html">
+      <span class="dn2">Day 19</span>
+      <span class="dnm">The Lie</span>
+      <span class="dcap">I can make my system admit failure instead of pretending.</span>
+      <span class="dfoot2"><span class="ddate">Sun 10 Jan</span><span class="dres">1 link</span></span>
+    </a>
+    <button class="stick" data-stick="19" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="20">
+    <a class="dl" href="day-20.html">
+      <span class="dn2">Day 20</span>
+      <span class="dnm">The Watcher ships</span>
+      <span class="dcap">I have a fourth live system, and it runs without me.</span>
+      <span class="dfoot2"><span class="ddate">Mon 11 Jan</span><span class="dres">1 link</span></span>
+    </a>
+    <button class="stick" data-stick="20" type="button">stick this card in</button>
+  </div></div>
       </div><div class="plateblock">
         <div class="pb-left"><div class="pnum2">V</div>
           <div class="pname">The Agent</div>
           <div class="prange">days 21–27</div>
           <div class="pcount">7 day cards, then the plate</div></div>
-        <div class="daygrid" style="--cols:7"><a class="dcard " href="day-21.html">
-    <span class="dn2">Day 21</span>
-    <span class="dnm">The Tool</span>
-    <span class="dcap">I know what an agent is, precisely: a model, some tools, and instructions.</span>
-    <span class="dfoot2"><span class="ddate">Tue 12 Jan</span><span class="dres">3 links</span></span>
-  </a><a class="dcard " href="day-22.html">
-    <span class="dn2">Day 22</span>
-    <span class="dnm">The First Loop</span>
-    <span class="dcap">I can write the loop that lets a model choose a tool.</span>
-    <span class="dfoot2"><span class="ddate">Wed 13 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-23.html">
-    <span class="dn2">Day 23</span>
-    <span class="dnm">The Choice</span>
-    <span class="dcap">I can make an agent choose between tools, which is where they start being useful.</span>
-    <span class="dfoot2"><span class="ddate">Thu 14 Jan</span><span class="dres">1 link</span></span>
-  </a><a class="dcard " href="day-24.html">
-    <span class="dn2">Day 24</span>
-    <span class="dnm">The Guardrails</span>
-    <span class="dcap">I can stop an agent doing something expensive or stupid.</span>
-    <span class="dfoot2"><span class="ddate">Fri 15 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-25.html">
-    <span class="dn2">Day 25</span>
-    <span class="dnm">The Cases</span>
-    <span class="dcap">I can prove an agent works, rather than hoping it does.</span>
-    <span class="dfoot2"><span class="ddate">Sat 16 Jan</span><span class="dres">3 links</span></span>
-  </a><a class="dcard " href="day-26.html">
-    <span class="dn2">Day 26</span>
-    <span class="dnm">The Cost</span>
-    <span class="dcap">I can run an agent on a budget I set, not one it sets.</span>
-    <span class="dfoot2"><span class="ddate">Sun 17 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-27.html">
-    <span class="dn2">Day 27</span>
-    <span class="dnm">The Agent ships</span>
-    <span class="dcap">I have shipped an agent, which is the thing the whole month was for.</span>
-    <span class="dfoot2"><span class="ddate">Mon 18 Jan</span><span class="dres">picked at standup</span></span>
-  </a></div>
+        <div class="daygrid" style="--cols:7"><div class="dcard " data-day="21">
+    <a class="dl" href="day-21.html">
+      <span class="dn2">Day 21</span>
+      <span class="dnm">The Tool</span>
+      <span class="dcap">I know what an agent is, precisely: a model, some tools, and instructions.</span>
+      <span class="dfoot2"><span class="ddate">Tue 12 Jan</span><span class="dres">3 links</span></span>
+    </a>
+    <button class="stick" data-stick="21" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="22">
+    <a class="dl" href="day-22.html">
+      <span class="dn2">Day 22</span>
+      <span class="dnm">The First Loop</span>
+      <span class="dcap">I can write the loop that lets a model choose a tool.</span>
+      <span class="dfoot2"><span class="ddate">Wed 13 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="22" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="23">
+    <a class="dl" href="day-23.html">
+      <span class="dn2">Day 23</span>
+      <span class="dnm">The Choice</span>
+      <span class="dcap">I can make an agent choose between tools, which is where they start being useful.</span>
+      <span class="dfoot2"><span class="ddate">Thu 14 Jan</span><span class="dres">1 link</span></span>
+    </a>
+    <button class="stick" data-stick="23" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="24">
+    <a class="dl" href="day-24.html">
+      <span class="dn2">Day 24</span>
+      <span class="dnm">The Guardrails</span>
+      <span class="dcap">I can stop an agent doing something expensive or stupid.</span>
+      <span class="dfoot2"><span class="ddate">Fri 15 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="24" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="25">
+    <a class="dl" href="day-25.html">
+      <span class="dn2">Day 25</span>
+      <span class="dnm">The Cases</span>
+      <span class="dcap">I can prove an agent works, rather than hoping it does.</span>
+      <span class="dfoot2"><span class="ddate">Sat 16 Jan</span><span class="dres">3 links</span></span>
+    </a>
+    <button class="stick" data-stick="25" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="26">
+    <a class="dl" href="day-26.html">
+      <span class="dn2">Day 26</span>
+      <span class="dnm">The Cost</span>
+      <span class="dcap">I can run an agent on a budget I set, not one it sets.</span>
+      <span class="dfoot2"><span class="ddate">Sun 17 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="26" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="27">
+    <a class="dl" href="day-27.html">
+      <span class="dn2">Day 27</span>
+      <span class="dnm">The Agent ships</span>
+      <span class="dcap">I have shipped an agent, which is the thing the whole month was for.</span>
+      <span class="dfoot2"><span class="ddate">Mon 18 Jan</span><span class="dres">picked at standup</span></span>
+    </a>
+    <button class="stick" data-stick="27" type="button">stick this card in</button>
+  </div></div>
       </div>
     <div class="plateblock">
         <div class="pb-left"><div class="pnum2">VI</div>
           <div class="pname">The Set</div><div class="prange">days 28–30</div>
           <div class="pcount">3 day cards, then the argument</div></div>
-        <div class="daygrid" style="--cols:3"><a class="dcard " href="day-28.html">
-    <span class="dn2">Day 28</span>
-    <span class="dnm">The Cull</span>
-    <span class="dcap">My GitHub reads as deliberate, in sixty seconds, to a stranger.</span>
-    <span class="dfoot2"><span class="ddate">Tue 19 Jan</span><span class="dres">3 links</span></span>
-  </a><a class="dcard " href="day-29.html">
-    <span class="dn2">Day 29</span>
-    <span class="dnm">The Demo</span>
-    <span class="dcap">I can explain what I built, out loud, to someone who might hire me.</span>
-    <span class="dfoot2"><span class="ddate">Wed 20 Jan</span><span class="dres">2 links</span></span>
-  </a><a class="dcard " href="day-30.html">
-    <span class="dn2">Day 30</span>
-    <span class="dnm">The Set</span>
-    <span class="dcap">I can show thirty days of work as one argument, and name what comes next.</span>
-    <span class="dfoot2"><span class="ddate">Thu 21 Jan</span><span class="dres">picked at standup</span></span>
-  </a></div></div>
+        <div class="daygrid" style="--cols:3"><div class="dcard " data-day="28">
+    <a class="dl" href="day-28.html">
+      <span class="dn2">Day 28</span>
+      <span class="dnm">The Cull</span>
+      <span class="dcap">My GitHub reads as deliberate, in sixty seconds, to a stranger.</span>
+      <span class="dfoot2"><span class="ddate">Tue 19 Jan</span><span class="dres">3 links</span></span>
+    </a>
+    <button class="stick" data-stick="28" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="29">
+    <a class="dl" href="day-29.html">
+      <span class="dn2">Day 29</span>
+      <span class="dnm">The Demo</span>
+      <span class="dcap">I can explain what I built, out loud, to someone who might hire me.</span>
+      <span class="dfoot2"><span class="ddate">Wed 20 Jan</span><span class="dres">2 links</span></span>
+    </a>
+    <button class="stick" data-stick="29" type="button">stick this card in</button>
+  </div><div class="dcard " data-day="30">
+    <a class="dl" href="day-30.html">
+      <span class="dn2">Day 30</span>
+      <span class="dnm">The Set</span>
+      <span class="dcap">I can show thirty days of work as one argument, and name what comes next.</span>
+      <span class="dfoot2"><span class="ddate">Thu 21 Jan</span><span class="dres">picked at standup</span></span>
+    </a>
+    <button class="stick" data-stick="30" type="button">stick this card in</button>
+  </div></div></div>
   </div>
   <div class="two" style="margin-top:3.4vh">
     <div class="blk"><h3>The clock, every day</h3><ul>
@@ -1783,19 +3197,20 @@
     </ol>
     <p class="last" style="margin-top:1.4vh">Check those four before you doubt yourself.</p>
   </div>
-  <div class="sechead" style="border-bottom-width:1px;margin-bottom:1.6vh"><div><h2 style="font-size:1.2vw">Today · three, spent like this</h2></div><div class="no">0 of 3 logged</div></div>
+  <div class="sechead" style="border-bottom-width:1px;margin-bottom:1.6vh"><div><h2 style="font-size:1.2vw">Today · three, spent like this</h2></div><div class="no" id="todaycount">0 of 3 logged</div></div>
   <div class="tracker">
-    <div class="slot"><span class="count">0 / 1</span><span class="sn2">One direct</span><div class="st2">A company careers page</div>
+    <div class="slot" data-slot="0"><span class="count">0 / 1</span><span class="sn2">One direct</span><div class="st2">A company careers page</div>
       <div class="sd">Applied within 24 hours of the posting. Shortlists form early. This is the highest-yield free habit you have.</div>
-      <div class="lines"><i></i><i></i><i></i></div></div>
-    <div class="slot"><span class="count">0 / 1</span><span class="sn2">One referral or alumni</span><div class="st2">A specific person, a specific role</div>
+      <div class="lines"><i></i><i></i><i></i></div><button class="logb" type="button">log one</button></div>
+    <div class="slot" data-slot="1"><span class="count">0 / 1</span><span class="sn2">One referral or alumni</span><div class="st2">A specific person, a specific role</div>
       <div class="sd">One message. A referral skips the screen that produces most rejections.</div>
-      <div class="lines"><i></i><i></i><i></i></div></div>
-    <div class="slot"><span class="count">0 / 1</span><span class="sn2">One portal</span><div class="st2">Naukri, LinkedIn or Instahyre</div>
+      <div class="lines"><i></i><i></i><i></i></div><button class="logb" type="button">log one</button></div>
+    <div class="slot" data-slot="2"><span class="count">0 / 1</span><span class="sn2">One portal</span><div class="st2">Naukri, LinkedIn or Instahyre</div>
       <div class="sd">A role posted in the last 48 hours. The volume base. Necessary, never sufficient.</div>
-      <div class="lines"><i></i><i></i><i></i></div></div>
+      <div class="lines"><i></i><i></i><i></i></div><button class="logb" type="button">log one</button></div>
   </div>
-  <p class="tnote">Nothing here is a card. There is no card for applying to a job, and no streak. This tracker records what you did, not who you are.</p>
+  <div class="histrow"><div><span class="lbl">Last fourteen days</span><div class="hist" id="apphist"></div></div>
+    <p class="tnote">Nothing here is a card. There is no card for applying to a job, and no streak. This tracker records what you did, not who you are.</p></div>
 </div></section>
 
 <section class="sec" id="roles"><div class="leafblock">
