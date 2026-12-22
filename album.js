@@ -71,12 +71,14 @@
       }
       hs.innerHTML=out;
     }
+    var nd=Object.keys(S.days).length, np=keys.filter(plateComplete).length;
+    var nc=0, seen={}; q('[data-chip]').forEach(function(el){ if(el.classList.contains('on')){ var ck=el.getAttribute('data-days')||''; if(!seen[ck]){ seen[ck]=1; nc++; } } });
     var st=document.getElementById('setstats');
-    if(st){
-      var nd=Object.keys(S.days).length, np=keys.filter(plateComplete).length;
-      var nc=0, seen={}; q('[data-chip]').forEach(function(el){ if(el.classList.contains('on')){ var ck=el.getAttribute('data-days')||''; if(!seen[ck]){ seen[ck]=1; nc++; } } });
-      st.textContent = nd+' day cards stuck in \u00b7 '+np+' of 5 plates \u00b7 '+nc+' of 6 proof chips \u00b7 '+Math.min(np,3)+' of 3 pins';
-    }
+    if(st){ st.textContent = nd+' day cards stuck in \u00b7 '+np+' of 5 plates \u00b7 '+nc+' of 6 proof chips \u00b7 '+Math.min(np,3)+' of 3 pins'; }
+    var e1=document.getElementById('st-days'); if(e1) e1.textContent=nd;
+    var e2=document.getElementById('st-plates'); if(e2) e2.textContent=np;
+    var e3=document.getElementById('st-chips'); if(e3) e3.textContent=nc;
+    var e4=document.getElementById('st-pins'); if(e4) e4.textContent=Math.min(np,3)+' / 3';
   }
   function toggleDay(n){ if(S.days[n]) delete S.days[n]; else S.days[n]=isoToday(); save(); apply(); }
   document.addEventListener('click',function(e){
