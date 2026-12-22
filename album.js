@@ -74,7 +74,7 @@
     var st=document.getElementById('setstats');
     if(st){
       var nd=Object.keys(S.days).length, np=keys.filter(plateComplete).length;
-      var nc=0; q('[data-chip]').forEach(function(el){ if(el.classList.contains('on')) nc++; });
+      var nc=0, seen={}; q('[data-chip]').forEach(function(el){ if(el.classList.contains('on')){ var ck=el.getAttribute('data-days')||''; if(!seen[ck]){ seen[ck]=1; nc++; } } });
       st.textContent = nd+' day cards stuck in \u00b7 '+np+' of 5 plates \u00b7 '+nc+' of 6 proof chips \u00b7 '+Math.min(np,3)+' of 3 pins';
     }
   }
