@@ -1,0 +1,1284 @@
+{
+ "meta": {
+  "purpose": "One specific, verified external resource per block of the thirty-day plan, or an explicit statement that the block needs none.",
+  "generated": "2026-12-22",
+  "source_days": "days-e84a2b6b.json (thirty day-specs, meta block: 2026-12-23 to 2027-01-21, 6.5 hours a day)",
+  "blocks_per_day": [
+   "build1",
+   "build2",
+   "read",
+   "fix",
+   "apply",
+   "wrap"
+  ],
+  "entry_shape": "url, title, author, kind, why (one line, why this one rather than the obvious one), checked, check (how it was verified). A block with no external resource has url: null, none: true, and a note saying why.",
+  "counts": {
+   "blocks": 180,
+   "with_url": 71,
+   "no_resource": 109,
+   "by_kind": {
+    "doc": 45,
+    "tool": 4,
+    "post": 16,
+    "video": 2,
+    "repo": 2,
+    "thread": 2
+   }
+  },
+  "rules_applied": [
+   "Every URL was fetched live on 2026-12-22 and the returned page title checked against the title recorded here.",
+   "No URL was written from memory: each one came from a live fetch that resolved, or from a search result that was then fetched.",
+   "Nothing that assumes a paid tool, a Mac, or a CS degree.",
+   "Course-platform landing pages are not used anywhere.",
+   "Where a block genuinely needs nothing, it says so instead of carrying a filler link."
+  ],
+  "caveat_x": "Two X/Twitter posts are included. x.com returns an empty body to a logged-out fetch, so each was verified through a Thread Navigator mirror that renders the post verbatim; the check field names the mirror. X search itself is login-walled, so candidate threads were reached through the post IDs preserved in the research report.",
+  "verification": "All 71 URLs were fetched live on 2026-12-22 and the returned page title compared with the recorded title. Six pages block a plain curl (Cloudflare, a 520, or JS-only rendering); each of those was fetched with the page-reading tool instead and the content matched. No URL was written from memory."
+ },
+ "resources": {
+  "1": {
+   "build1": {
+    "url": "https://antigravity.google/docs/getting-started/",
+    "title": "Get started with Google Antigravity",
+    "author": "Google",
+    "kind": "doc",
+    "why": "The install and first-run page for the exact tool the plan uses, with a section per surface; the obvious alternative is a setup video that goes stale the moment the UI moves.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Get started | Google Antigravity Docs"
+   },
+   "build2": {
+    "url": "https://vercel.com/docs/git",
+    "title": "Deploying Git Repositories with Vercel",
+    "author": "Vercel",
+    "kind": "doc",
+    "why": "Shows the import-a-repo flow and the settings that matter (framework preset, root directory); a generic 'deploy to Vercel' video spends ten minutes on a Next.js app he does not have yet.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Deploying Git Repositories with Vercel | Vercel Documentation"
+   },
+   "read": {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content",
+    "title": "HTML: Creating the content",
+    "author": "MDN (Mozilla)",
+    "kind": "doc",
+    "why": "Uses the same head/body/div/link vocabulary as the answer key, on a page he could type himself; the usual beginner substitute is a four-hour video that delays the reading.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: HTML: Creating the content - Learn web development | MDN"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Breaking a page and reloading it is the exercise. Nothing to look up unless the page will not load at all, in which case the browser's own error text is the source."
+   },
+   "apply": {
+    "url": "https://www.naukri.com/fresher-jobs",
+    "title": "Fresher Jobs in India",
+    "author": "Naukri.com (Info Edge)",
+    "kind": "tool",
+    "why": "Real Indian fresher JDs, filterable by experience, which is what he is being asked to read; LinkedIn's jobs page geo-redirects and buries fresher roles under recommendations.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; JS-rendered page with no static title, content fetched and matched: Fresher Jobs, 108071 vacancies listed"
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, log, name tomorrow's task. No reading involved, and no source would improve it."
+   }
+  },
+  "2": {
+   "build1": {
+    "url": null,
+    "none": true,
+    "note": "Making the page his own is writing, not reading. A template would defeat the point of the block; the CSS is covered by the read entry."
+   },
+   "build2": {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata",
+    "title": "What's in the head? Web page metadata",
+    "author": "MDN (Mozilla)",
+    "kind": "doc",
+    "why": "Title, meta description and favicon in one page, each with what it does to a search result; the 'SEO checklist' post is 80% things a one-page site does not need.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: What's in the head? Web page metadata - Learn web development | MDN"
+   },
+   "read": {
+    "url": "https://web.dev/learn/css",
+    "title": "Learn CSS",
+    "author": "web.dev (Google Chrome team)",
+    "kind": "doc",
+    "why": "An evergreen CSS course, one concept per page, so he can jump straight to the box model and colours he is changing; a framework's docs would teach the framework instead.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Learn CSS  |  web.dev"
+   },
+   "fix": {
+    "url": "https://developer.chrome.com/docs/devtools/network/reference",
+    "title": "Network features reference",
+    "author": "Chrome DevTools (Google)",
+    "kind": "doc",
+    "why": "Documents request blocking and network throttling, which is how he sees what a slow connection sees; most 'test your site' posts just say run Lighthouse.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Network features reference  |  Chrome DevTools  |  Chrome for Developers"
+   },
+   "apply": {
+    "url": "https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files",
+    "title": "Ignoring files",
+    "author": "GitHub Docs",
+    "kind": "doc",
+    "why": "The exact .gitignore and .env pattern from the host that will otherwise accept the secret; the common substitute is a Stack Overflow ignore file he cannot explain.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Ignoring files - GitHub Docs"
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit with a message, push, log. No external resource needed."
+   }
+  },
+  "3": {
+   "build1": {
+    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme",
+    "title": "Managing your profile README",
+    "author": "GitHub Docs",
+    "kind": "doc",
+    "why": "The mechanism (a repo named exactly his username) plus what shows on the profile; the popular awesome-profile-README list is a wall of badges that makes every profile look the same.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Managing your profile README - GitHub Docs"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "A master resume is his own writing. Templates produce the thing reviewers recognise as a template; the teachable half of this block is the JD drill in read."
+   },
+   "read": {
+    "url": "https://www.techjobsdata.com/guides/how-to-read-a-tech-job-listing/",
+    "title": "How to Read a Tech Job Listing Like an Engineer",
+    "author": "TechJobsData",
+    "kind": "post",
+    "why": "Reads a listing for the signal: seniority words, must-have versus nice-to-have, what the stack really implies; the usual 'tailor your resume to the JD' post skips the reading.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: How to Read a Tech Job Listing Like an Engineer | TechJobsData Guides"
+   },
+   "fix": {
+    "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories",
+    "title": "About repositories",
+    "author": "GitHub Docs",
+    "kind": "doc",
+    "why": "Covers what a repo page actually shows and the links that break when a repo is renamed or archived, which is the 404 this block exists to catch.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: About repositories - GitHub Docs"
+   },
+   "apply": {
+    "url": "https://www.instahyre.com/",
+    "title": "Instahyre: job search in India",
+    "author": "Instahyre",
+    "kind": "tool",
+    "why": "Free for candidates, invite-based and India-specific, so the applications land where a fresher profile is actually read; Naukri is already the volume base.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 via fetch tool on 2026-12-22 (curl hits the site's Cloudflare challenge); page title: Job Search in India | Find Your Dream Job - Instahyre"
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit and push the profile README, log. No reading."
+   }
+  },
+  "4": {
+   "build1": {
+    "url": "https://www.youtube.com/watch?v=51DbAwcmqD8",
+    "title": "Build a responsive card: HTML and CSS tutorial",
+    "author": "Kevin Powell",
+    "kind": "video",
+    "why": "A build of exactly the component he has to write by hand, with each CSS line explained as it is typed; the agent is off today, so a video he can pause is the right teacher.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; YouTube serves a script shell to curl, fetch tool returned the title and metadata: Build a responsive card - HTML and CSS tutorial, channel Kevin Powell"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The review comes from the agent in his own editor. An external linter would flag style, not the lines he cannot explain."
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "He is the source: explain his own forty lines out loud. Outsourcing this to an article would remove the only thing the card measures."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Copying his own component and changing the content is the test. Nothing to read."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications, one direct on a careers page. There is no list to read; the work is finding the company and its page."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log. No reading."
+   }
+  },
+  "5": {
+   "build1": {
+    "url": "https://ai.google.dev/gemini-api/docs/api-key",
+    "title": "Using Gemini API keys",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "Covers creating the key in AI Studio and the warning about putting it in code; every 'free Gemini key' video stops at the key and never says where it must not go.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Using Gemini API keys - Gemini API | Google AI Studio"
+   },
+   "build2": {
+    "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route",
+    "title": "route.js: Route Handlers",
+    "author": "Vercel (Next.js)",
+    "kind": "doc",
+    "why": "The server-side file that keeps the key out of the browser, with the exact handler signature; a generic 'hide your API key' post usually shows an Express server he is not running.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: route.js"
+   },
+   "read": {
+    "url": "https://ai.google.dev/gemini-api/docs/text-generation",
+    "title": "Text generation",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "Documents the request fields he must explain (model, contents, temperature, maxOutputTokens) and what each does; the SDK README shows a call without the parameters.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Text generation - Gemini API | Google AI Studio"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "The three failures are his own to break. The error text comes from the API; the job is turning it into a message a person can read."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Uses the boards from day 3. The only new rule is the 48-hour filter, which is a button on each board rather than a resource."
+   },
+   "wrap": {
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "title": "Gemini Developer API pricing",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "The per-million-token prices he needs to turn into rupees per call, from the vendor; a blog's 'Gemini is cheap' line cannot become his own number.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Gemini Developer API pricing - Gemini API | Google AI Studio"
+   }
+  },
+  "6": {
+   "build1": {
+    "url": null,
+    "none": true,
+    "note": "A textarea, a button and a result panel. Form pages get read on day 13; today the agent writes it and the read block is the prompt."
+   },
+   "build2": {
+    "url": "https://ai.google.dev/gemini-api/docs/structured-output",
+    "title": "Structured outputs",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "Shows the response schema that makes the model return JSON instead of prose, which is the whole block; 'ask it to return JSON' is the advice that breaks on the first long input.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Structured outputs - Gemini API | Google AI Studio"
+   },
+   "read": {
+    "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+    "title": "Prompt design strategies",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "Has the instruction-following and few-shot sections needed to fix the one instruction the model ignored; a prompt-engineering course covers ten techniques he will not use this week.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Prompt design strategies - Gemini API | Google AI Studio"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Hostile inputs are his own to feed in. The failure list is the output, not a reading."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3. No new resource."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log. No reading."
+   }
+  },
+  "7": {
+   "build1": {
+    "url": "https://vercel.com/docs/environment-variables",
+    "title": "Environment variables",
+    "author": "Vercel",
+    "kind": "doc",
+    "why": "The dashboard path for adding the key to the host plus the redeploy rule that catches everyone; the alternative is pasting the key in 'just for now', which is the mistake this day prevents.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Environment variables | Vercel Documentation"
+   },
+   "build2": {
+    "url": "https://www.makeareadme.com/",
+    "title": "Make a README",
+    "author": "Danny Guo",
+    "kind": "doc",
+    "why": "A short, opinionated template with the sections a stranger needs, and why each exists; awesome-readme (day 28) is for polishing, this is for writing the first one in twenty minutes.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Make a README"
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "Five-why on his own code. The answers have to come from him or the check is worthless."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "A stranger using it is the test. Watching one person beats any usability checklist."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications linking the live Reader. Uses the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, portfolio entry. No reading."
+   }
+  },
+  "8": {
+   "build1": {
+    "url": null,
+    "none": true,
+    "note": "Feeding it a real document and writing the failure down is the block. A tutorial would pre-empt the finding."
+   },
+   "build2": {
+    "url": "https://www.pinecone.io/learn/chunking-strategies/",
+    "title": "Chunking Strategies for LLM Applications",
+    "author": "Roie Schwaber-Cohen (Pinecone)",
+    "kind": "post",
+    "why": "Explains fixed-size, recursive and overlap with the trade-offs, which is what choosing a simple split needs; 'use LangChain text splitters' adds a library before he knows why.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Chunking Strategies for LLM Applications | Pinecone"
+   },
+   "read": {
+    "url": "https://www.youtube.com/watch?v=8OJC21T2SL4",
+    "title": "The 5 Levels of Text Splitting for Retrieval",
+    "author": "Greg Kamradt",
+    "kind": "video",
+    "why": "A working walkthrough from no splitting to semantic splitting, so the reason overlap exists is visible in the retrieval results; a written explainer cannot show that side by side.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; YouTube serves a script shell to curl, fetch tool returned the title and metadata: The 5 Levels Of Text Splitting For Retrieval, channel Greg Kamradt, 1:08:59, 2024-01-08"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Tables and headers are his own test documents. The result is the note he writes."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the failure. No reading."
+   }
+  },
+  "9": {
+   "build1": {
+    "url": "https://ai.google.dev/gemini-api/docs/tokens",
+    "title": "Understand and count tokens",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "The API call that returns tokens in and out, which is the number he multiplies by the price; logging characters instead of tokens is the shortcut that makes the cost line wrong.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Understand and count tokens - Gemini API | Google AI Studio"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "A maximum input size and a calls-per-hour cap are ten lines of his own code. A rate-limiting library is right at scale and wrong on day 9."
+   },
+   "read": {
+    "url": "https://pasqualepillitteri.it/en/news/13277/diff-rule-ai-code-explain-line-by-line",
+    "title": "The Diff Rule: never commit AI code you cannot explain line by line",
+    "author": "Pasquale Pillitteri",
+    "kind": "post",
+    "why": "The named rule with the three questions per hunk, from the person who wrote it up; 'review your AI code' posts say be careful without giving a repeatable test.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 via fetch tool on 2026-12-22 (curl returns a 520 from the site's CDN); page title: The Diff Rule, never commit AI code you cannot explain line by line"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Exceeding his own cap is the test. The refusal message is his to write."
+   },
+   "apply": {
+    "url": "https://hopinjobs.com/pricing",
+    "title": "Hopin pricing",
+    "author": "Hopin",
+    "kind": "tool",
+    "why": "Free for students in India and built around referral emails sent from his own Gmail, which is the extra message this day adds; most referral tools charge per send.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; JS-rendered page with no static title, content fetched and matched: Hopin pricing, free for students in India"
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, update the cost line. No reading."
+   }
+  },
+  "10": {
+   "build1": {
+    "url": "https://sqlbolt.com/",
+    "title": "SQLBolt: interactive SQL lessons",
+    "author": "SQLBolt",
+    "kind": "tool",
+    "why": "Interactive in the browser with no install, teaching CREATE/INSERT/SELECT in the order he needs them; the SQLite CLI tutorial assumes terminal comfort he does not have yet.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: SQLBolt - Learn SQL - Introduction to SQL"
+   },
+   "build2": {
+    "url": "https://www.sqlite.org/lang_createtable.html",
+    "title": "CREATE TABLE",
+    "author": "SQLite (Hipp, Kennedy, Mistachkin)",
+    "kind": "doc",
+    "why": "The exact syntax for the applications table including column types and constraints; SQLBolt teaches queries, so the two cover different halves of the day.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: CREATE TABLE"
+   },
+   "read": {
+    "url": "https://www.sqlite.org/datatype3.html",
+    "title": "Datatypes In SQLite",
+    "author": "SQLite",
+    "kind": "doc",
+    "why": "Explains type affinity and why a date stored as text still works until it does not, which is precisely the question in the block; generic SQL tutorials assume a strict typed database.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Datatypes In SQLite"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Making the database refuse a bad row is done through the constraints on the CREATE TABLE page above."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications, entered into his own tool. No reading."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, note what the database refused. No reading."
+   }
+  },
+  "11": {
+   "build1": {
+    "url": "https://learndjango.com/tutorials/database-design-tutorial-for-beginners",
+    "title": "Database Design Tutorial for Beginners",
+    "author": "Will Vincent (LearnDjango)",
+    "kind": "post",
+    "why": "Walks from one flat table to separate related tables with real SQL, which is the migration he is doing; the normalization textbook explains anomalies in the abstract.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Database Design Tutorial for Beginners | LearnDjango.com"
+   },
+   "build2": {
+    "url": "https://www.sqlite.org/lang_altertable.html",
+    "title": "ALTER TABLE",
+    "author": "SQLite",
+    "kind": "doc",
+    "why": "SQLite's ALTER is limited, and this page says exactly which changes need the copy-and-rename dance; a Postgres migration tutorial would give syntax that does not run.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: ALTER TABLE"
+   },
+   "read": {
+    "url": "https://www.datacamp.com/tutorial/normalization-in-dbms",
+    "title": "Normalization in DBMS: a complete guide with SQL examples",
+    "author": "DataCamp",
+    "kind": "post",
+    "why": "Names the update anomaly, which is the company-rename question in the block; most design posts show the final schema without the failure it prevents.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 via fetch tool on 2026-12-22 (curl hits Cloudflare); page title: Normalization in DBMS: A Complete Guide with SQL Examples | DataCamp"
+   },
+   "fix": {
+    "url": "https://www.sqlite.org/foreignkeys.html",
+    "title": "SQLite Foreign Key Support",
+    "author": "SQLite",
+    "kind": "doc",
+    "why": "Foreign keys are off by default in SQLite and ON DELETE has to be chosen explicitly, which is exactly the rule the block asks him to write down.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: SQLite Foreign Key Support"
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the migration. No reading."
+   }
+  },
+  "12": {
+   "build1": {
+    "url": "https://authjs.dev/getting-started",
+    "title": "Auth.js: Getting Started",
+    "author": "Auth.js",
+    "kind": "doc",
+    "why": "The library the stack names, with the credentials path; a hand-rolled bcrypt tutorial skips sessions and leaves him with half a login.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Auth.js | Getting Started"
+   },
+   "build2": {
+    "url": "https://authjs.dev/getting-started/session-management/get-session",
+    "title": "Auth.js: Get Session",
+    "author": "Auth.js",
+    "kind": "doc",
+    "why": "How the session is read on the server and what a refresh does to it, which is the persistence this block asks for.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Auth.js | Get Session"
+   },
+   "read": {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "title": "Password Storage Cheat Sheet",
+    "author": "OWASP Foundation",
+    "kind": "doc",
+    "why": "The salted-hash answer an interviewer expects, including which algorithms are still acceptable in 2026; blog tutorials still recommend ones this page has retired.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Password Storage - OWASP Cheat Sheet Series"
+   },
+   "fix": {
+    "url": "https://nextjs.org/docs/app/guides/authentication",
+    "title": "How to implement authentication in Next.js",
+    "author": "Vercel (Next.js)",
+    "kind": "doc",
+    "why": "Shows the redirect-before-render pattern for a protected route; the Auth.js docs assume he already knows where the check belongs.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: How to implement authentication in Next.js"
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, confirm no secret in the repo. No reading."
+   }
+  },
+  "13": {
+   "build1": {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
+    "title": "Client-side form validation",
+    "author": "MDN (Mozilla)",
+    "kind": "doc",
+    "why": "Required, pattern, min/max and the built-in messages, which is the whole form; a validation library adds a dependency before he has seen what the browser does free.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Client-side form validation - Learn web development | MDN"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The weekly view is his own product decision. Nothing to read."
+   },
+   "read": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation",
+    "title": "Using HTML form validation and the Constraint Validation API",
+    "author": "MDN (Mozilla)",
+    "kind": "doc",
+    "why": "Explains validity states and which ones fail silently, which is the bug class the block names; the intro page stops at the happy path.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Using HTML form validation and the Constraint Validation API - HTML | MDN"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Entering ten applications as a stranger is the test. The hesitations are his own list."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications through his own form. No reading."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the hesitations. No reading."
+   }
+  },
+  "14": {
+   "build1": {
+    "url": "https://neon.com/docs/guides/nextjs",
+    "title": "Connect a Next.js application to Neon",
+    "author": "Neon",
+    "kind": "doc",
+    "why": "The connection string, the serverless driver and the environment variables in one page, from the provider the stack names; Vercel's own Postgres docs now route here.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Connect a Next.js application to Neon - Neon Docs"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The README follows the template he already used on day 7. Re-reading it would not change the writing."
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "Five-why across his own tracker. The answers have to come from him."
+   },
+   "fix": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag",
+    "title": "The meta viewport tag",
+    "author": "MDN (Mozilla)",
+    "kind": "doc",
+    "why": "The one line that makes a page render at phone width; 'make it responsive' posts jump to media queries when the actual bug is a missing viewport tag.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: <meta name=\"viewport\"> HTML attribute value - HTML | MDN"
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications linking the live tracker. Uses the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, portfolio entry. No reading."
+   }
+  },
+  "15": {
+   "build1": {
+    "url": "https://github.com/public-apis/public-apis",
+    "title": "public-apis: a collective list of free APIs",
+    "author": "public-apis contributors",
+    "kind": "repo",
+    "why": "A maintained index with auth and CORS noted per API, so he can pick one that needs no key; 'top 10 APIs to practise' listicles are mostly dead or paid.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: GitHub - public-apis/public-apis: A collective list of free APIs · GitHub"
+   },
+   "build2": {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON",
+    "title": "Working with JSON",
+    "author": "MDN (Mozilla)",
+    "kind": "doc",
+    "why": "Parsing, accessing and handling missing fields, in the browser and in Node; a framework's fetch wrapper hides the part he needs to understand.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Working with JSON - Learn web development | MDN"
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "Reading the raw response next to his parsed result is the exercise; his own code and the live response are the source."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "A bad ID and no network are his own failures to produce. The messages are his to write."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log what the docs did not say. No reading."
+   }
+  },
+  "16": {
+   "build1": {
+    "url": "https://vercel.com/docs/schedules/migrate-from-cron-jobs",
+    "title": "Migrating from Cron Jobs to Vercel Schedules",
+    "author": "Vercel",
+    "kind": "doc",
+    "why": "The current shape of a daily job on Vercel (a schedules entry in vercel.json with a path and GET), written after Cron Jobs became legacy; every blog post still shows the old crons array.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Migrating from Cron Jobs to Vercel Schedules | Vercel Documentation"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The run table is his own schema, one insert per run. No reading."
+   },
+   "read": {
+    "url": "https://vercel.com/docs/functions/limitations",
+    "title": "Vercel Functions limits",
+    "author": "Vercel",
+    "kind": "doc",
+    "why": "Duration and timeout limits, which is the real answer to what happens when the machine sleeps; the question is about serverless, not about his laptop.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Vercel Functions Limits | Vercel Documentation"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Running the job twice by accident is the exercise, and today he is told not to fix it."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the damage. No reading."
+   }
+  },
+  "17": {
+   "build1": {
+    "url": "https://www.postgresql.org/docs/current/sql-insert.html",
+    "title": "INSERT, including ON CONFLICT",
+    "author": "PostgreSQL Global Development Group",
+    "kind": "doc",
+    "why": "The exact clause that makes a duplicate insert do nothing, with the conflict target he needs; 'check then insert' is the race the fix block catches.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: PostgreSQL: Documentation: 19: INSERT"
+   },
+   "build2": {
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "title": "Constraints (unique, exclusion, not-null)",
+    "author": "PostgreSQL Global Development Group",
+    "kind": "doc",
+    "why": "Where the second path's protection lives, at the database level; application-level dedupe would fail the same way the first attempt did.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: PostgreSQL: Documentation: 19: 5.5. Constraints"
+   },
+   "read": {
+    "url": "https://brandur.org/idempotency-keys",
+    "title": "Implementing Stripe-like Idempotency Keys in Postgres",
+    "author": "Brandur Leach",
+    "kind": "post",
+    "why": "The clearest write-up of idempotency with real SQL and the failure modes, by an engineer who shipped it; Stripe's own page states the contract but not how to build it.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Implementing Stripe-like Idempotency Keys in Postgres — brandur.org"
+   },
+   "fix": {
+    "url": "https://x.com/cyrilXBT/status/2091331618979905582",
+    "title": "How I became an AI dev with Claude in 24 hours",
+    "author": "cyrilXBT (@cyrilXBT)",
+    "kind": "thread",
+    "why": "The thread this day is named after: twenty parallel bids and ten duplicate webhooks, found by tests rather than by reading code. Same bug, his scale.",
+    "checked": "2026-12-22",
+    "check": "x.com returns an empty body to a logged-out fetch; post text and author confirmed 2026-12-22 through the mirror https://threadnavigator.com/thread/2091331618979905582/"
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log before and after counts. No reading."
+   }
+  },
+  "18": {
+   "build1": {
+    "url": "https://core.telegram.org/bots/tutorial",
+    "title": "From BotFather to 'Hello World'",
+    "author": "Telegram",
+    "kind": "doc",
+    "why": "A free alert channel that reaches any Indian phone without a paid SMS provider, taught from the bot token to the first message; email alerting needs a domain or a paid tier.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: From BotFather to 'Hello World'"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The daily summary is his own message format. No reading."
+   },
+   "read": {
+    "url": "https://jvns.ca/blog/2022/12/07/tips-for-analyzing-logs/",
+    "title": "Tips for analyzing logs",
+    "author": "Julia Evans",
+    "kind": "post",
+    "why": "How to reconstruct what happened from log lines, which is the exercise; 'add logging' posts show the library, not the reading.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Tips for analyzing logs"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Silencing the job on purpose is the test. Nothing to read."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log one real alert. No reading."
+   }
+  },
+  "19": {
+   "build1": {
+    "url": null,
+    "none": true,
+    "note": "Injecting four failures is his own work. What each should say is the decision the block is teaching."
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The status line is his own design. Reading someone else's dashboard would not settle what unknown means for his job."
+   },
+   "read": {
+    "url": "https://www.morling.dev/blog/whats-in-a-good-error-message/",
+    "title": "What's in a Good Error Message?",
+    "author": "Gunnar Morling",
+    "kind": "post",
+    "why": "Breaks a message into what happened, why, and what to do next, which is the rewrite the block asks for; 'error handling best practices' posts talk about exceptions, not wording.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: What's in a Good Error Message? - Gunnar Morling"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Killing the outside source is the test. The behaviour is the finding."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the failure matrix. No reading."
+   }
+  },
+  "20": {
+   "build1": {
+    "url": "https://vercel.com/docs/schedules",
+    "title": "Vercel Schedules overview",
+    "author": "Vercel",
+    "kind": "doc",
+    "why": "Timezone, execution history and the fact it is in beta on every plan, which is what 'confirm it survives a restart' turns on; day 16's page covers the file, this covers the run.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Vercel Schedules Overview | Vercel Documentation"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The README follows the template from days 7 and 14. No reading."
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "Five-why on the watcher. His own code is the source."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Leaving it alone for two hours is the test. The status line is his own."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, portfolio entry. No reading."
+   }
+  },
+  "21": {
+   "build1": {
+    "url": "https://x.com/aashatwt/status/2035958180224917805",
+    "title": "How to actually get started building AI agents",
+    "author": "aasha (@aashatwt)",
+    "kind": "thread",
+    "why": "States the definition this day is built on, a model plus some tools plus instructions, and names the trap of watching fifty videos and building nothing; the alternative is a 90-minute explainer.",
+    "checked": "2026-12-22",
+    "check": "x.com returns an empty body to a logged-out fetch; post text and author confirmed 2026-12-22 through the mirror https://threadnavigator.com/thread/2035958180224917805/"
+   },
+   "build2": {
+    "url": "https://ai.google.dev/gemini-api/docs/function-calling",
+    "title": "Function calling with the Gemini API",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "The declaration format for one tool and the response shape he has to handle; an agent framework would do this for him and hide the thing he is meant to learn.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Function calling with the Gemini API - Gemini API | Google AI Studio"
+   },
+   "read": {
+    "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+    "title": "Writing effective tools for agents",
+    "author": "Anthropic",
+    "kind": "post",
+    "why": "About the description the model actually reads, which is this block's subject; most tool-calling tutorials treat the description as boilerplate.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Writing effective tools for AI agents \\ Anthropic"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Bad input to his own tool. The refusal message is his to write."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the task definition. No reading."
+   }
+  },
+  "22": {
+   "build1": {
+    "url": "https://ampcode.com/how-to-build-an-agent",
+    "title": "How to Build an Agent",
+    "author": "Thorsten Ball (Amp)",
+    "kind": "post",
+    "why": "A complete agent loop in about 400 lines, with the loop shown as code rather than a diagram; the shortest path from what is a loop to mine runs.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: How to Build an Agent - Amp"
+   },
+   "build2": {
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "title": "Building effective AI agents",
+    "author": "Anthropic",
+    "kind": "post",
+    "why": "Where the step limit and the stop condition belong, and why an agent needs both; it is the piece practitioners cite, and it is short.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Building effective AI agents \\ Anthropic"
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "Reading his own loop to find where it could run forever is the exercise. The answer is in his file."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Making the model repeat a tool call is his own test. The log is the evidence."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the step limit. No reading."
+   }
+  },
+  "23": {
+   "build1": {
+    "url": null,
+    "none": true,
+    "note": "The second tool connects to something he already built. No external source knows his tracker's shape."
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "Writing instructions so the choice is predictable is the work. The system-instruction section of the text-generation page he read on day 5 is the only reference needed."
+   },
+   "read": {
+    "url": "https://hamel.dev/blog/posts/evals/",
+    "title": "Your AI Product Needs Evals",
+    "author": "Hamel Husain",
+    "kind": "post",
+    "why": "Shows how to build the case list and score it, which is what his ten-task count becomes; evals vendor pages sell a platform rather than a method.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Your AI Product Needs Evals – Hamel’s Blog"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Finding the wrong-tool case is the exercise, and the fix is instructions he writes."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the number out of ten. No reading."
+   }
+  },
+  "24": {
+   "build1": {
+    "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
+    "title": "Permission policies (auto-allow vs confirm tiers)",
+    "author": "Anthropic (Claude Platform)",
+    "kind": "doc",
+    "why": "A published permission model with auto-allow and confirm tiers, which is the shape of the list he has to write; the vendor is Claude's, so he copies the shape and not the API. 'Agent safety' posts stay at the level of principles.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Permission policies - Claude Platform Docs"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The confirmation pause is his own flow. The permission page above defines the tiers it implements."
+   },
+   "read": {
+    "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+    "title": "The lethal trifecta for AI agents",
+    "author": "Simon Willison",
+    "kind": "post",
+    "why": "Gives a checklist for what an agent with private data and a send tool can be tricked into; generic prompt-injection explainers never connect it to his own tool list.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: The lethal trifecta for AI agents: private data, untrusted content, and external communication"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Asking it to do something outside its permissions is the test. The refusal is his to write."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the permission list. No reading."
+   }
+  },
+  "25": {
+   "build1": {
+    "url": "https://www.promptfoo.dev/docs/configuration/test-cases/",
+    "title": "Test case configuration: variables, assertions, data",
+    "author": "Promptfoo",
+    "kind": "doc",
+    "why": "The input, expected and assert shape for a case, which is exactly the ten-case table; a spreadsheet can hold the cases but cannot run them.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Test Case Configuration - Variables, Assertions, and Data | Promptfoo"
+   },
+   "build2": {
+    "url": "https://www.promptfoo.dev/docs/intro",
+    "title": "Promptfoo intro",
+    "author": "Promptfoo",
+    "kind": "doc",
+    "why": "The free local CLI that runs the set and prints pass or fail; a hosted eval platform wants an account and a key before the first case runs.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Intro | Promptfoo"
+   },
+   "read": {
+    "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+    "title": "Assertions and metrics for LLM output",
+    "author": "Promptfoo",
+    "kind": "doc",
+    "why": "The list of assertions and what each one catches, which is the would-this-catch-a-regression question; the intro page only shows one.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Assertions and Metrics - LLM Output Validation | Promptfoo"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Changing one instruction to see which cases break is the exercise. Nothing to read."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the score and the limits. No reading."
+   }
+  },
+  "26": {
+   "build1": {
+    "url": "https://ai.google.dev/gemini-api/docs/caching",
+    "title": "Context caching",
+    "author": "Google (Gemini API)",
+    "kind": "doc",
+    "why": "The one lever that cuts cost without touching quality when the same instructions and tools go out every run; 'reduce your tokens' posts say trim the prompt without keeping the behaviour.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Context caching - Gemini API | Google AI Studio"
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The budget stop is his own code. No reading."
+   },
+   "read": {
+    "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "title": "Effective context engineering for AI agents",
+    "author": "Anthropic",
+    "kind": "post",
+    "why": "Where the tokens actually go, system prompt, tools, history, and what to cut first; a cost calculator gives him the number without the cause.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Effective context engineering for AI agents \\ Anthropic"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Running the full set at half budget is the test. The stop message is his."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log cost before and after. No reading."
+   }
+  },
+  "27": {
+   "build1": {
+    "url": null,
+    "none": true,
+    "note": "Deploying with the guardrails and budget is the same Vercel and environment-variable work from days 7 and 14. No new source."
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The README is assembled from what he already wrote for four projects. Reading another template would not add a line."
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "Five-why across the agent. His own code is the source."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "A stranger using it with their own task is the test. The first thing that goes wrong is the output."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications leading with the agent. Uses the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, portfolio entry. No reading."
+   }
+  },
+  "28": {
+   "build1": {
+    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/pinning-items-to-your-profile",
+    "title": "Pinning items to your profile",
+    "author": "GitHub Docs",
+    "kind": "doc",
+    "why": "The six-pin limit and how the order works, which decides what a reviewer sees first; 'clean up your GitHub' posts say pin without saying the top row is the whole profile.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Pinning items to your profile - GitHub Docs"
+   },
+   "build2": {
+    "url": "https://github.com/matiassingers/awesome-readme",
+    "title": "awesome-readme: a curated list of READMEs",
+    "author": "matiassingers and contributors",
+    "kind": "repo",
+    "why": "Real READMEs that pass the sixty-second test, to compare his own against; a template gives structure, this gives a standard.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: GitHub - matiassingers/awesome-readme: A curated list of awesome READMEs · GitHub"
+   },
+   "read": {
+    "url": "https://codeprepped.com/github",
+    "title": "The 60-second GitHub pass",
+    "author": "CodePrepped",
+    "kind": "post",
+    "why": "A reviewer's checklist of what gets decided in the first minute, which is the test this block runs; portfolio advice aimed at designers does not apply.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: The 60-second GitHub pass · CodePrepped"
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Clicking every live link is the check. No source needed."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications on the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit, push, log the three pins. No reading."
+   }
+  },
+  "29": {
+   "build1": {
+    "url": "https://obsproject.com/kb/quick-start-guide/",
+    "title": "OBS Quick Start Guide",
+    "author": "OBS Project",
+    "kind": "doc",
+    "why": "Free, records screen and microphone together on Windows or Linux, and the official guide is five steps; Loom's free tier caps the length and puts its badge on his demo.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Quick Start Guide | OBS"
+   },
+   "build2": {
+    "url": "https://www.frontend.beauty/interview/explaining-projects-in-interviews",
+    "title": "Explaining Projects in Interviews",
+    "author": "Frontend Beauty",
+    "kind": "post",
+    "why": "A structure for problem, decision, what broke, what I would change, which is the sixty-second script; 'tell me about yourself' advice answers a different question.",
+    "checked": "2026-12-22",
+    "check": "HTTP 200 on 2026-12-22; page title: Explaining Projects in Interviews | Frontend Beauty"
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "The ten questions are about his own code. Writing them down is the work; a question bank would prepare him for someone else's project."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "Re-recording the phrases where he said the AI did it is the exercise. Nothing to read."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications with the demo link. Uses the boards from day 3."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Commit the demo link, log the ten answers. No reading."
+   }
+  },
+  "30": {
+   "build1": {
+    "url": null,
+    "none": true,
+    "note": "Counting his own set is arithmetic on his own record. No source."
+   },
+   "build2": {
+    "url": null,
+    "none": true,
+    "note": "The capability list is his own writing, one line per thing he can now do. A template would flatten it into a skills list."
+   },
+   "read": {
+    "url": null,
+    "none": true,
+    "note": "Comparing his day-one page with his day-thirty page is the exercise. Both are his."
+   },
+   "fix": {
+    "url": null,
+    "none": true,
+    "note": "The one embarrassing thing is for him to find and fix. No reading."
+   },
+   "apply": {
+    "url": null,
+    "none": true,
+    "note": "Three applications, then next week's target. Uses the boards and the referral route from day 9."
+   },
+   "wrap": {
+    "url": null,
+    "none": true,
+    "note": "Write the next thirty days. No reading."
+   }
+  }
+ }
+}
