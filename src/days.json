@@ -1,0 +1,630 @@
+{
+  "meta": {
+    "start": "2026-12-23",
+    "end": "2027-01-21",
+    "hours_per_day": 6.5,
+    "clock": {
+      "0900": "Standup 1 (15 min)",
+      "0915-1045": "Build A (90)",
+      "1100-1215": "Build B (75)",
+      "1300-1415": "Read and explain (75)",
+      "1430-1530": "Fix and verify (60)",
+      "1540-1640": "Apply, 3 roles (60)",
+      "1640-1710": "Commit, log, plan (30)",
+      "1900": "Standup 2 (15 min)"
+    },
+    "projects": {
+      "shopfront": "The Shopfront, days 1-4, the site everything else is listed in",
+      "reader": "The Reader, days 5-9, a document explained by a model",
+      "tracker": "The Tracker, days 10-14, a database and a login",
+      "watcher": "The Watcher, days 15-20, a scheduled job that tells him",
+      "agent": "The Agent, days 21-27, tools, guardrails, cases",
+      "set": "The Set, days 28-30, cull, demo, defend"
+    },
+    "stack": "Decided on day 1, never reopened: plain HTML, CSS and a little JavaScript for days 1 to 4, one file per page. From day 5, Next.js (App Router, JavaScript not TypeScript) deployed on Vercel. SQLite on his own machine from day 10, then Neon Postgres free tier when it is deployed. Auth.js for the login on day 12. A Gemini API key on the free tier for model calls from day 5. GitHub for every repo. The page should say: do not shop for tools, this is decided."
+  },
+  "days": [
+    {
+      "n": 1,
+      "date": "2026-12-23",
+      "wd": "Wed",
+      "name": "The Link",
+      "proj": "shopfront",
+      "cap": "I can put a page on the internet and send someone the link.",
+      "blocks": {
+        "build1": "Make a GitHub account and a Google account if he has none. Install Antigravity from antigravity.google, free plan, no card, and confirm it opens. Then ask it for one page: his name, one sentence about what he wants to do, one photo placeholder, one contact link. Nothing else.",
+        "build2": "Four steps, checking each one: (1) create the repo on GitHub; (2) push the folder to it; (3) import the repo on Vercel; (4) deploy. If a step shows a red error, paste the whole error to the agent and fix that one step before moving on.",
+        "read": "Open index.html, the file with body in it, and read it top to bottom. Write five lines in his own words on what head, body, div and link each do. Answer key: head is the settings, body is what you see, div is a box, link pulls something in.",
+        "fix": "Break it and put it back: change a heading, delete a closing tag, reload, see what happened, fix it. Then open the URL on his phone on mobile data.",
+        "apply": "No applications yet. Read two real job descriptions for AI developer or junior developer roles and write the three things each one repeats. Create log.md, a plain text file, with today's date and one line.",
+        "wrap": "Commit and push. Add one line to log.md. Name tomorrow's first task in one sentence."
+      },
+      "holding": "A live URL and a repo with at least three commits.",
+      "done": "The URL opens on his phone on mobile data, and the repo shows at least three commits, the last one pushed after the deploy worked. Nothing today is graded: if the link works, the day worked.",
+      "standup": "The URL, opened on his phone, on camera.",
+      "card": "The Link. Proof chip: I can put a page on the internet."
+    },
+    {
+      "n": 2,
+      "date": "2026-12-24",
+      "wd": "Thu",
+      "name": "The Shopfront",
+      "proj": "shopfront",
+      "cap": "My page says who I am in ten seconds, and I know which file does what.",
+      "blocks": {
+        "build1": "Make the page his: a real photo, one sentence naming the role he wants, three short sections (what I am learning, what I have built, how to reach me). Keep it to one screen.",
+        "build2": "Add a favicon, a page title, and a meta description. Check it on a phone width. Fix the spacing by hand, not by asking the agent to redesign it.",
+        "read": "Find the file that controls the colours and spacing. Change one value, see what moves, change it back. Write down which value controls what, in six lines.",
+        "fix": "Test every link on the page. Fix the dead one. Check the page with images blocked, so he sees what a slow connection sees.",
+        "apply": "Create a .gitignore before anything else and confirm .env is in it. Then two portal applications and one direct one, logged.",
+        "wrap": "Commit with a message that says what changed. Push. Log. Name tomorrow's first task."
+      },
+      "holding": "A page that states who he is, a .gitignore that protects secrets, and a first day of three applications.",
+      "done": "A person who does not know him can say what he does after ten seconds on the page, and the repo has a .gitignore excluding .env.",
+      "standup": "The page, plus one sentence on which file he changed and what it moved.",
+      "card": "The Shopfront. Proof chip: my page says who I am, and I can change it myself."
+    },
+    {
+      "n": 3,
+      "date": "2026-12-25",
+      "wd": "Fri",
+      "name": "The Storefront",
+      "proj": "shopfront",
+      "cap": "My GitHub looks deliberate, and my resume is pointed at the roles I actually want.",
+      "blocks": {
+        "build1": "Create the profile repo (name exactly his username) with a README: photo, one line, the live site link, three empty project slots. Then archive or make private every old coursework repo: eleven repos at four minutes each, done before anything else today. Unpin everything.",
+        "build2": "Master resume v1: one page, a summary line he will rewrite per role, a projects block, education, skills. Then profiles on Naukri, LinkedIn and Instahyre, each linking the live site.",
+        "read": "Read three real job descriptions for AI developer or junior developer roles. For each, write the three things the JD repeats. This is the JD-reading drill he will use daily.",
+        "fix": "Check every link in the profile README and the resume. A 404 here costs him interviews, so this is the block where it gets caught.",
+        "apply": "Three applications using the three JDs he just read. One line in the log for each on what the role really wants.",
+        "wrap": "Commit and push the profile README. Log. Name tomorrow's first task."
+      },
+      "holding": "A GitHub profile that reads as deliberate, a master resume, three live job profiles, and three applications that were actually read.",
+      "done": "His GitHub profile top screen shows a photo, a name, one sentence and the live site link, with no coursework repo visible. Three applications are logged with a JD note each.",
+      "standup": "The profile page, and one JD note he can say out loud.",
+      "card": "The Storefront. Proof chip: my GitHub reads as mine, not as homework.",
+      "half_day": "25 December: half day. Three hours, the two build blocks and the wrap. The card is still earnable, everything else is carried."
+    },
+    {
+      "n": 4,
+      "date": "2026-12-26",
+      "wd": "Sat",
+      "name": "By Hand",
+      "proj": "shopfront",
+      "cap": "I can write forty lines myself, and I can explain every one of them.",
+      "blocks": {
+        "build1": "Agent off. Write a project card component by hand: an image, a title, two lines, a link. Forty lines of HTML and CSS, copied from nothing. This is the first hand-written code of the month.",
+        "build2": "Turn the agent back on and ask it to review his forty lines, one comment per line, no rewrites. Then he fixes what he agrees with, himself.",
+        "read": "Explain his own forty lines out loud, line by line, to the log. Delete only what he cannot explain, and expect that to be one or two lines, not all of them. If the component turns out to be agent-written, the card is not awarded and the day is carried.",
+        "fix": "Add a second project card by copying his own component and changing the content. It should take five minutes. If it takes twenty, the component was wrong.",
+        "apply": "Three applications, one of them direct on a company careers page.",
+        "wrap": "Commit with a message naming the component. Push. Log. Name tomorrow's first task."
+      },
+      "holding": "A component he wrote, in his repo, that he can defend line by line.",
+      "done": "Every line of his forty is explained in the log, and a second card was added in under ten minutes by copying his own work.",
+      "standup": "Pick three random lines from his component and explain them without looking.",
+      "card": "By Hand. Proof chip: I can write and defend my own code."
+    },
+    {
+      "n": 5,
+      "date": "2026-12-27",
+      "wd": "Sun",
+      "name": "The Key",
+      "proj": "reader",
+      "cap": "I can call a model from my own code without leaking the key or the bill.",
+      "blocks": {
+        "build1": "Get a Gemini API key from Google AI Studio, free tier, no card. Put it in .env, never in code. Make the smallest possible call: send one paragraph, get a summary back, print it. If it asks for billing details, stop and use the free tier key only.",
+        "build2": "Move the call behind a server route so the key never reaches the browser. Confirm by viewing source in the browser and searching for the key.",
+        "read": "Read the request the code sends: model, messages, temperature, max tokens. Write down what each field does and what happens if max tokens is 5.",
+        "fix": "Test three failures: missing key, wrong key, no network. Each one must show a readable message, not a stack trace.",
+        "apply": "Three applications. One must be a role posted in the last 48 hours.",
+        "wrap": "Commit. Confirm .env is not in the commit. Push. Log the cost of one call, in rupees."
+      },
+      "holding": "A working model call from his own server, a key that is not in the repo, and a known cost per call.",
+      "done": "The key does not appear anywhere in the repo or the browser source, and he can say what one call costs.",
+      "standup": "Show the key is absent from the repo, then run one call live.",
+      "card": "The Key. Proof chip: I handle secrets and cost like an adult."
+    },
+    {
+      "n": 6,
+      "date": "2026-12-28",
+      "wd": "Mon",
+      "name": "The Reader v1",
+      "proj": "reader",
+      "cap": "I can turn a document into a structured answer, on purpose.",
+      "blocks": {
+        "build1": "Build the input: a textarea, a button, a result panel. Paste text, get three bullets and three quotes from the text. Quotes must come from the input, not invented.",
+        "build2": "Make the output structured (JSON) and render it as a card. Handle the empty input and the very long input.",
+        "read": "Read the prompt he wrote. Find one instruction the model ignored, and change the prompt until it obeys. Write down what changed.",
+        "fix": "Feed it something hostile: a wall of text with no full stops, a document in another language, a page of numbers. Note what breaks.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log. Name tomorrow's first task."
+      },
+      "holding": "A working tool that takes text and returns a structured, checkable answer.",
+      "done": "The quotes it returns are actually in the input, and the empty and overlong cases both show a readable message.",
+      "standup": "Run it on a paragraph he has never shown it, live.",
+      "card": "The Reader v1. Proof chip: I can make a model produce a checkable answer."
+    },
+    {
+      "n": 7,
+      "date": "2026-12-29",
+      "wd": "Tue",
+      "name": "The Reader ships",
+      "proj": "reader",
+      "cap": "I have shipped a second real thing, and a stranger can run it.",
+      "blocks": {
+        "build1": "Deploy it. Fix the environment variables in the host, not in the code. Get a live URL that works for someone who is not him.",
+        "build2": "Write the README: what it does, a screenshot, the live link, three commands to run it, two decisions he made and why.",
+        "read": "Five-why check: pick five lines at random and answer why each exists. One answer may be I do not know, and here is how I would find out, which counts as a pass. Anything else he cannot answer gets rewritten or removed now, before the card.",
+        "fix": "Send the link to one person who is not in this plan and watch them use it without help. Write down the first thing they got wrong.",
+        "apply": "Three applications, all three linking the live Reader.",
+        "wrap": "Commit. Push. Project card and portfolio entry: live link, screenshot, what it does, what it proves, repo link."
+      },
+      "holding": "Two live projects, a README that passes the thirty-second test, and a stranger who has used it.",
+      "done": "A stranger opened the link and used it without instruction, and the five-why check was passed on five random lines.",
+      "standup": "The live link, plus the one thing the stranger got wrong and what he did about it.",
+      "card": "The Reader. Project card. Proof chip: I can ship a tool with a secret, a cost and a failure path."
+    },
+    {
+      "n": 8,
+      "date": "2026-12-30",
+      "wd": "Wed",
+      "name": "The Wall",
+      "proj": "reader",
+      "cap": "I can find the real limit of my own tool and work around it.",
+      "blocks": {
+        "build1": "Feed the Reader a real forty-page document. Watch it fail. Write down the exact failure before touching anything.",
+        "build2": "Fix it the simple way first: split the document into pieces, summarise each, then summarise the summaries. No new library unless the simple way fails twice.",
+        "read": "Read the chunking code and explain why the pieces overlap. Change the overlap and see what breaks.",
+        "fix": "Test on a document with tables and one with headers and footers. Note which one survives.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the failure and the fix in one paragraph, because this is the first entry in his 'what breaks' list."
+      },
+      "holding": "A tool that handles a real document, and the first written record of a limit he found himself.",
+      "done": "A forty-page document produces an answer in under two minutes, and the log names the original failure in his own words.",
+      "standup": "Run it on the forty-page document, live.",
+      "card": "The Wall. Proof chip: I find limits and work around them instead of giving up."
+    },
+    {
+      "n": 9,
+      "date": "2026-12-31",
+      "wd": "Thu",
+      "name": "The Bill",
+      "proj": "reader",
+      "cap": "I know what my tool costs per use and I can stop it running away.",
+      "blocks": {
+        "build1": "Instrument the tool: log tokens in, tokens out and rupees per call. Show a running total on the page for his own use.",
+        "build2": "Add a hard cap: a maximum input size, a maximum calls per hour, and a message when the cap is hit. Then test the cap.",
+        "read": "Learn the Diff Rule today and apply it for the first time: open the staged diff, and for each hunk answer what it does, why here, what breaks without it. Write the three answers for the three largest hunks.",
+        "fix": "Deliberately exceed the cap and confirm the tool refuses cleanly instead of spending.",
+        "apply": "Three applications. Also send one referral or alumni message, which does not count as one of the three.",
+        "wrap": "Commit. Push. Update the Reader's portfolio entry with the cost line."
+      },
+      "holding": "A tool with a visible cost and a hard stop, and the Diff Rule in use.",
+      "done": "The page shows rupees per call, and exceeding the cap produces a refusal, not a bill. The Diff Rule answers are written for three hunks.",
+      "standup": "State the cost of one run, and one Diff Rule answer he gave himself.",
+      "card": "The Bill. Proof chip: I control cost instead of discovering it."
+    },
+    {
+      "n": 10,
+      "date": "2027-01-01",
+      "wd": "Fri",
+      "name": "The Table",
+      "proj": "tracker",
+      "cap": "I can store something and get it back, and I understand why that is hard.",
+      "blocks": {
+        "build1": "Create a database (SQLite locally is enough to start). One table for applications: company, role, date, channel, status, link. Write the schema by hand before the agent touches it.",
+        "build2": "Insert ten rows: his real applications so far. Read them back and render a plain list.",
+        "read": "Read the schema. Explain what a primary key is, what a type is, and what happens if he stores a date as text. Then fix one wrong type.",
+        "fix": "Try to insert a row with a missing company and a date of 'yesterday'. Make the database or the code refuse it.",
+        "apply": "Three applications, all logged straight into his own tool instead of a spreadsheet. This is the day the tracker starts eating its own dog food.",
+        "wrap": "Commit. Push. Note in the log what the database refused and why."
+      },
+      "holding": "His own applications living in his own database.",
+      "done": "Ten real applications are stored and displayed, and an invalid row is refused with a readable reason.",
+      "standup": "Show the list, then try to add a bad row live.",
+      "card": "The Table. Proof chip: I can store real data and make it refuse nonsense.",
+      "half_day": "1 January: half day. Three hours, the two build blocks and the wrap. The card is still earnable, everything else is carried."
+    },
+    {
+      "n": 11,
+      "date": "2027-01-02",
+      "wd": "Sat",
+      "name": "The Shape",
+      "proj": "tracker",
+      "cap": "I can design a data model instead of one big table.",
+      "blocks": {
+        "build1": "Split the one table into three: companies, applications, stages. Write the relationships on paper first, then in SQL.",
+        "build2": "Migrate the ten rows without losing them. If it breaks, restore from a copy and try again. Keeping the old data is the point of the exercise.",
+        "read": "Explain why three tables beat one. Name the exact thing that would go wrong with one table when a company changes its name.",
+        "fix": "Delete a company that has applications attached. Make the database refuse, then decide the rule: block, or cascade. Write the rule down.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the migration, including what broke the first time."
+      },
+      "holding": "A real data model with a migration he performed himself and a written rule for deletion.",
+      "done": "The three tables hold the same ten rows as before, and deleting a company with applications attached behaves exactly as his written rule says.",
+      "standup": "Show the three tables, and say the deletion rule from memory.",
+      "card": "The Shape. Proof chip: I can model data and migrate it without losing it."
+    },
+    {
+      "n": 12,
+      "date": "2027-01-03",
+      "wd": "Sun",
+      "name": "The Door",
+      "proj": "tracker",
+      "cap": "I can put a login in front of my own data and know what not to store.",
+      "blocks": {
+        "build1": "Add a login: one user, email and password. Use a library for hashing, never his own. Store a hash, never the password.",
+        "build2": "Add a session so a refresh does not log him out, and a logout that actually ends it.",
+        "read": "Read what the hashing library stores and why a salt exists. Write four lines explaining it to himself, because this is the question an interviewer asks.",
+        "fix": "Try to reach the list page without logging in. It must redirect. Then try with a wrong password five times and see what happens.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Confirm no password or hash is in the repo or the logs."
+      },
+      "holding": "A tracker only he can open, with a login he understands.",
+      "done": "The list page redirects when logged out, the password is stored only as a hash, and he can explain salt in four lines.",
+      "standup": "Log out, try to open the list, and explain what is stored.",
+      "card": "The Door. Proof chip: I can put auth in front of data and explain it."
+    },
+    {
+      "n": 13,
+      "date": "2027-01-04",
+      "wd": "Mon",
+      "name": "The Form",
+      "proj": "tracker",
+      "cap": "I can build a form that people other than me can use.",
+      "blocks": {
+        "build1": "Build the add-application form and the status change: applied, replied, assessment, interview, rejected, offer. Every field validated before it saves.",
+        "build2": "Add the one view he will actually use: this week, three a day, what is outstanding. The number is a rate, not a debt.",
+        "read": "Read the validation code. Break each rule on purpose and note which ones fail silently, which is the bug class that ruins trust in a form.",
+        "fix": "Enter ten applications through the form as if he were a stranger, and write down every moment he hesitated.",
+        "apply": "Three applications, entered through the form he just built.",
+        "wrap": "Commit. Push. Log the hesitations."
+      },
+      "holding": "A tracker that a stranger could use, with a weekly view rather than a daily scoreboard.",
+      "done": "Ten applications entered through the form without a single silent validation failure, and the weekly view shows a rate not a streak.",
+      "standup": "Enter one application live, and name one hesitation he fixed.",
+      "card": "The Form. Proof chip: I can build a usable form and find my own silent failures."
+    },
+    {
+      "n": 14,
+      "date": "2027-01-05",
+      "wd": "Tue",
+      "name": "The Tracker ships",
+      "proj": "tracker",
+      "cap": "I have a deployed app with a database and a login, and I can defend it.",
+      "blocks": {
+        "build1": "Deploy with a hosted database and the environment variables set in the host. Get the live URL working for a logged-in stranger.",
+        "build2": "README: what it does, screenshot, live link, how to run, the data model in five lines, what he would do next. Then the portfolio entry.",
+        "read": "Five-why check across the tracker. Five random lines, answered without looking. Anything unanswerable gets rewritten today.",
+        "fix": "Open the deployed app on a phone and add one application from it. Fix whatever is unusable on a small screen.",
+        "apply": "Three applications, all linking the live tracker as the second portfolio piece.",
+        "wrap": "Commit. Push. Project card and portfolio entry. Third project done."
+      },
+      "holding": "Three live projects, one of them with auth and a database.",
+      "done": "The deployed app accepts a new application from a phone, and the five-why check passed.",
+      "standup": "Add an application from his phone, live.",
+      "card": "The Tracker. Project card. Proof chip: I can ship an app with users, data and a door."
+    },
+    {
+      "n": 15,
+      "date": "2027-01-06",
+      "wd": "Wed",
+      "name": "The Outside",
+      "proj": "watcher",
+      "cap": "I can take data from a system I do not control.",
+      "blocks": {
+        "build1": "Pick a real outside source: a public jobs feed, an RSS feed, or a public API he actually wants. Read its documentation and make one successful request with his own code.",
+        "build2": "Parse the response and store what he needs in his own table. Handle the fields that are missing, because they will be.",
+        "read": "Read the raw response and the parsed result side by side. Name three fields that could be null and what his code does when they are.",
+        "fix": "Call it with a bad ID and with no network. Both must produce a readable failure, not a crash.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log what the documentation did not tell him."
+      },
+      "holding": "Data from an outside system, in his database, with a failure path.",
+      "done": "A real response is parsed and stored, and two bad requests produce readable errors.",
+      "standup": "Show one real record that came from outside.",
+      "card": "The Outside. Proof chip: I can work with data I do not control."
+    },
+    {
+      "n": 16,
+      "date": "2027-01-07",
+      "wd": "Thu",
+      "name": "The Clock",
+      "proj": "watcher",
+      "cap": "I can make something happen without me being there.",
+      "blocks": {
+        "build1": "Schedule the job to run daily. Start with a manual trigger he can run on demand, then a scheduled one. Know the difference between the two.",
+        "build2": "Make it record every run: when, how many records, how long, success or not. This table is the point of the day.",
+        "read": "Read what happens to a scheduled job when the machine sleeps, and what happens on the host when it restarts. Write the answer down.",
+        "fix": "Run the job twice by accident and see what the data looks like. Do not fix it yet. Tomorrow is that day.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the double-run damage in one line."
+      },
+      "holding": "A job that runs on its own and a table that records what it did.",
+      "done": "The run table shows at least two runs, one triggered by hand and one by the schedule.",
+      "standup": "Show the run table, and say what happened when it ran twice.",
+      "card": "The Clock. Proof chip: I can make software run without me."
+    },
+    {
+      "n": 17,
+      "date": "2027-01-08",
+      "wd": "Fri",
+      "name": "The Duplicate",
+      "proj": "watcher",
+      "cap": "I can make a job safe to run twice, which is the bug that ships in real systems.",
+      "blocks": {
+        "build1": "Fix the double-run: a unique key on the outside ID, and an insert that does nothing if the row exists. Run it twice and prove nothing doubled.",
+        "build2": "Add the same protection to a second path: the same record arriving with slightly different fields must still not duplicate.",
+        "read": "Explain idempotency in three sentences, using his own job as the example. This is the sentence he will use in an interview.",
+        "fix": "Race it: fire the job twice at the same second. See what the database does. This is the same bug cyrilXBT found with parallel bids, at his scale.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the before and after counts."
+      },
+      "holding": "A job that is safe to run twice, and a race he has actually triggered.",
+      "done": "Two simultaneous runs leave the table with no duplicates, and he can explain idempotency in three sentences using his own code.",
+      "standup": "Run it twice at once, then show the count.",
+      "card": "The Duplicate. Proof chip: I can make a system safe to retry."
+    },
+    {
+      "n": 18,
+      "date": "2027-01-09",
+      "wd": "Sat",
+      "name": "The Silence",
+      "proj": "watcher",
+      "cap": "I know whether my job ran, without opening it.",
+      "blocks": {
+        "build1": "Add logging that a human can read: one line per run, one line per failure, with the reason. Then an alert to his own email or phone when a run fails.",
+        "build2": "Add a daily summary he receives: what changed, what is new. The Watcher has to tell him something or it is not a watcher.",
+        "read": "Read the logs from a failed run and reconstruct what happened without looking at the code. If he cannot, the logs are wrong, not him.",
+        "fix": "Silence the job on purpose (break the schedule) and confirm he finds out within a day rather than a week.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log one real alert he received."
+      },
+      "holding": "A job that reports on itself and a daily message he actually gets.",
+      "done": "A deliberately broken run produces an alert he received, and a normal run produces a summary he read.",
+      "standup": "Show the alert from the broken run.",
+      "card": "The Silence. Proof chip: I can tell whether my system is alive."
+    },
+    {
+      "n": 19,
+      "date": "2027-01-10",
+      "wd": "Sun",
+      "name": "The Lie",
+      "proj": "watcher",
+      "cap": "I can make my system admit failure instead of pretending.",
+      "blocks": {
+        "build1": "Inject failures: a slow response, a 500, an empty body, a field that changed type. For each, decide what the system should say, then make it say that.",
+        "build2": "Add a status line to the page: last run, records today, last error. If it cannot know, it must say unknown rather than green.",
+        "read": "Read his own error messages as if he were a stranger. Rewrite the three worst so they say what happened, what to do, and whether anything was lost.",
+        "fix": "Kill the outside source for an hour and confirm the system degrades rather than lies.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the failure matrix: four failures, four behaviours."
+      },
+      "holding": "A system that tells the truth when it is broken, which is rarer than one that works.",
+      "done": "Four injected failures each produce a distinct, readable message, and the status line says unknown when it does not know.",
+      "standup": "Break it live and read the message it gives.",
+      "card": "The Lie. Proof chip: my systems admit failure."
+    },
+    {
+      "n": 20,
+      "date": "2027-01-11",
+      "wd": "Mon",
+      "name": "The Watcher ships",
+      "proj": "watcher",
+      "cap": "I have a fourth live system, and it runs without me.",
+      "blocks": {
+        "build1": "Deploy with the schedule running on the host. Confirm it survives a restart. Get the live URL working.",
+        "build2": "README with a screenshot of the daily message, the architecture in five lines, and the failure behaviour. Then the portfolio entry.",
+        "read": "Five-why check on the watcher. Five random lines, answered without looking.",
+        "fix": "Leave it alone for two hours and come back. Did it run? If he has to ask, the status line is wrong.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Project card and portfolio entry. Four projects done, one to go."
+      },
+      "holding": "Four live projects, one of which runs on its own.",
+      "done": "The deployed job ran on schedule with nobody watching, and the five-why check passed.",
+      "standup": "Show the last two scheduled runs from the deployed system.",
+      "card": "The Watcher. Project card. Proof chip: I can ship something that runs without me and tells me when it fails."
+    },
+    {
+      "n": 21,
+      "date": "2027-01-12",
+      "wd": "Tue",
+      "name": "The Tool",
+      "proj": "agent",
+      "cap": "I know what an agent is, precisely: a model, some tools, and instructions.",
+      "blocks": {
+        "build1": "On paper, before any code: the one task his agent will do, the two or three tools it needs, and what it is not allowed to do. Write the definition of done for the task.",
+        "build2": "Build one tool as a plain function with a clear name, inputs and outputs, and a description the model will read. Test it without any model involved.",
+        "read": "Read the tool description he wrote. Ask whether a stranger could use it correctly from that description alone. Rewrite it until yes.",
+        "fix": "Give the tool bad input: missing field, wrong type, huge string. It must refuse with a message the model can act on.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the task definition and the tool list."
+      },
+      "holding": "A written task definition, a tool that works on its own, and a description the model can act on.",
+      "done": "The tool passes a test without a model, and its description is clear enough that a stranger could call it correctly.",
+      "standup": "Read the task definition out loud, then run the tool by hand.",
+      "card": "The Tool. Proof chip: I can define a task precisely enough for an agent."
+    },
+    {
+      "n": 22,
+      "date": "2027-01-13",
+      "wd": "Wed",
+      "name": "The First Loop",
+      "proj": "agent",
+      "cap": "I can write the loop that lets a model choose a tool.",
+      "blocks": {
+        "build1": "Wire the tool into a call: the model returns a tool call, his code runs it, the result goes back. Handle the case where the model calls nothing.",
+        "build2": "Add a maximum number of steps and a clear stop. Log every step: what the model asked, what the tool returned.",
+        "read": "Read the loop and explain where it could run forever. Then find the exact line that prevents it.",
+        "fix": "Make the model call the same tool five times in a row. The step limit must stop it, and the log must show why.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the step limit and the loop it prevented."
+      },
+      "holding": "A working single-tool agent loop with a stop condition.",
+      "done": "A repeated tool call is stopped by the step limit, and the log shows every step.",
+      "standup": "Show the log of a run where the model used the tool twice.",
+      "card": "The First Loop. Proof chip: I can write an agent loop and stop it."
+    },
+    {
+      "n": 23,
+      "date": "2027-01-14",
+      "wd": "Thu",
+      "name": "The Choice",
+      "proj": "agent",
+      "cap": "I can make an agent choose between tools, which is where they start being useful.",
+      "blocks": {
+        "build1": "Add a second tool that connects to something he already built, his tracker or his watcher. Now the agent has to pick.",
+        "build2": "Write the instructions so the choice is predictable: when to use which, and what to do when neither fits.",
+        "read": "Run ten tasks and count how often it picked the right tool. Write the number down. This is his first evaluation, whether he calls it that or not.",
+        "fix": "Find the case where it picks wrong and fix it with instructions, not code, if possible. Note which fix worked.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the ten-task result as a number out of ten."
+      },
+      "holding": "An agent that chooses between two real tools, with a measured accuracy.",
+      "done": "Ten tasks are logged with which tool it chose, and the right-tool rate is written down as a number.",
+      "standup": "State the number out of ten, and one case it got wrong.",
+      "card": "The Choice. Proof chip: I can measure whether an agent is actually working."
+    },
+    {
+      "n": 24,
+      "date": "2027-01-15",
+      "wd": "Fri",
+      "name": "The Guardrails",
+      "proj": "agent",
+      "cap": "I can stop an agent doing something expensive or stupid.",
+      "blocks": {
+        "build1": "Add the guardrails: a cap on steps, a cap on rupees per run, a list of actions it may take without asking, and a list that requires confirmation.",
+        "build2": "Make the confirmation real: a run that wants to write to the database pauses and asks, and does nothing if nobody answers.",
+        "read": "Read the permission list and try to think like an attacker: what could this agent do that would cost money or delete something?",
+        "fix": "Ask the agent to do something outside its permissions. It must refuse, and the refusal must be readable.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the permission list in the README."
+      },
+      "holding": "An agent with a written permission list and a real confirmation step.",
+      "done": "A request outside the permission list is refused, and an unconfirmed write does not happen.",
+      "standup": "Ask it to do something it is not allowed to do, live.",
+      "card": "The Guardrails. Proof chip: I can bound what an agent can do to my systems."
+    },
+    {
+      "n": 25,
+      "date": "2027-01-16",
+      "wd": "Sat",
+      "name": "The Cases",
+      "proj": "agent",
+      "cap": "I can prove an agent works, rather than hoping it does.",
+      "blocks": {
+        "build1": "Write ten test cases: input, expected behaviour, what counts as a pass. Include two that should fail gracefully and one that should refuse.",
+        "build2": "Run all ten. Record pass or fail with the actual output. Fix the failures that matter; leave the ones that are honest limits and write them down.",
+        "read": "Read his own test cases. Ask whether each one would catch a regression, or only confirm today's behaviour.",
+        "fix": "Change one instruction and see which cases break. That is the value of the set.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the score out of ten and the three known limits."
+      },
+      "holding": "A test set of ten cases, a score, and a written list of honest limits.",
+      "done": "Ten cases run automatically, the score is recorded, and every failure is either fixed or written down as a known limit.",
+      "standup": "Run the ten cases live and read the score.",
+      "card": "The Cases. Proof chip: I can prove an agent works and name where it does not."
+    },
+    {
+      "n": 26,
+      "date": "2027-01-17",
+      "wd": "Sun",
+      "name": "The Cost",
+      "proj": "agent",
+      "cap": "I can run an agent on a budget I set, not one it sets.",
+      "blocks": {
+        "build1": "Measure tokens and rupees per run across his ten cases. Find the most expensive one and cut it in half without losing the pass.",
+        "build2": "Add a per-run and per-day budget with a hard stop, and a message when it is reached.",
+        "read": "Read where the tokens actually go: instructions, tool results, or the conversation history. Cut the biggest one.",
+        "fix": "Run the full set with the budget at half. It must stop cleanly and say so.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log cost per run before and after."
+      },
+      "holding": "An agent that costs a known amount and stops at a limit.",
+      "done": "Cost per run is measured, the most expensive case is cheaper, and the budget stop works.",
+      "standup": "State the cost before and after in rupees.",
+      "card": "The Cost. Proof chip: I can run an agent on a budget."
+    },
+    {
+      "n": 27,
+      "date": "2027-01-18",
+      "wd": "Mon",
+      "name": "The Agent ships",
+      "proj": "agent",
+      "cap": "I have shipped an agent, which is the thing the whole month was for.",
+      "blocks": {
+        "build1": "Deploy it with the guardrails and the budget in place. Get the live URL working for someone who is not him.",
+        "build2": "README: the task, the tools, the permission list, the ten-case score, the cost, and the known limits. This README is the best thing on his GitHub if it is honest.",
+        "read": "Five-why check across the agent. Five random lines, answered without looking.",
+        "fix": "Let a stranger use it with a task of their choosing, and write down the first thing that went wrong.",
+        "apply": "Three applications, leading with the agent.",
+        "wrap": "Commit. Push. Project card and portfolio entry. Five projects done."
+      },
+      "holding": "Five live projects, the last one an agent with tests and a budget.",
+      "done": "A stranger completed a task with the deployed agent, and the README states the score, the cost and the limits.",
+      "standup": "Run the stranger's task live, and read the known limits.",
+      "card": "The Agent. Project card, the lead pin. Proof chip: I can build, bound and prove an agent."
+    },
+    {
+      "n": 28,
+      "date": "2027-01-19",
+      "wd": "Tue",
+      "name": "The Cull",
+      "proj": "set",
+      "cap": "My GitHub reads as deliberate, in sixty seconds, to a stranger.",
+      "blocks": {
+        "build1": "Archive or privatise everything that is not one of the five. Unpin all. Pin three: the agent, the tracker, the shopfront. Each pin gets a one-line description and topics.",
+        "build2": "Rewrite all five READMEs against the sixty-second test: what it is, a screenshot, a live link, three commands, two decisions, what is next.",
+        "read": "Read each README as a stranger and time how long it takes to say what the project does. Anything over thirty seconds gets cut.",
+        "fix": "Click every live link. Fix or remove every dead one. A dead demo is worse than no demo, and this is the day it gets caught.",
+        "apply": "Three applications.",
+        "wrap": "Commit. Push. Log the three pins and why each one."
+      },
+      "holding": "A GitHub front page that answers who, what to open, can I run it, is he shipping, how to reach him.",
+      "done": "Three pins, all three live, and each README passes the thirty-second test with a stranger.",
+      "standup": "Open his GitHub profile and walk the five questions in under a minute.",
+      "card": "The Cull. Proof chip: my GitHub reads as deliberate."
+    },
+    {
+      "n": 29,
+      "date": "2027-01-20",
+      "wd": "Wed",
+      "name": "The Demo",
+      "proj": "set",
+      "cap": "I can explain what I built, out loud, to someone who might hire me.",
+      "blocks": {
+        "build1": "Record a two-minute screen capture of the agent working, with his voice: what it does, what it refuses, what it costs. One take, then one retake, then stop.",
+        "build2": "Write and say a sixty-second explanation of each of the five projects: the problem, the decision he made, what broke, what he would change.",
+        "read": "Answer ten interview questions about his own code, written down first: why this database, why this auth, what happens on failure, what would you do differently.",
+        "fix": "Re-record anything where he said 'the AI did it' instead of 'I decided'. That phrase loses interviews.",
+        "apply": "Three applications, each with the demo link.",
+        "wrap": "Commit the demo link into the profile README. Log the ten answers."
+      },
+      "holding": "A two-minute demo and ten answers he can give without notes.",
+      "done": "The demo is recorded and linked, and he answered all ten questions without saying 'the AI did it'.",
+      "standup": "Play the demo, then answer two of the ten questions cold.",
+      "card": "The Demo. Proof chip: I can explain my work to someone who might hire me."
+    },
+    {
+      "n": 30,
+      "date": "2027-01-21",
+      "wd": "Thu",
+      "name": "The Set",
+      "proj": "set",
+      "cap": "I can show thirty days of work as one argument, and name what comes next.",
+      "blocks": {
+        "build1": "Count the set honestly: day cards earned, project cards, proof cards. Anything carried gets a date it will be done, not a mark of shame.",
+        "build2": "Write the 'what I can now do' list, one line per capability, each tied to a live link. This is the public half of the page and the top of his resume.",
+        "read": "Re-read the day-one page and the day-thirty page side by side. Write five lines on what changed, because he will be asked.",
+        "fix": "Fix the one thing that would embarrass him if a hiring manager opened it today. There is always exactly one.",
+        "apply": "Three applications, then set next week's target: same three a day, one referral a day.",
+        "wrap": "Commit. Push. Write the next thirty days in one page: what to deepen, what to learn, what to apply for."
+      },
+      "holding": "A complete set, a public capability list, and a written plan for the next month.",
+      "done": "Every capability on the list has a working link, the set is counted honestly, and the next thirty days are written down.",
+      "standup": "Read the capability list aloud, one link at a time.",
+      "card": "The Set. Proof chip: thirty days, five projects, one argument."
+    }
+  ]
+}
