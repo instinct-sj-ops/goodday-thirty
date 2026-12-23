@@ -60,3 +60,13 @@ are fixed: `index.html`, `day-NN.html`, `private-9f3c.html`, `album.css`, `album
 `out/index.html`, `out/private-9f3c.html`) to those names, and injects the progress
 script into every day page. If a rebuild ever has to go up through the web upload rather
 than the editor, the rename map at the top of `flatten.mjs` is the one place to change.
+
+## The slip rule
+
+A day is only behind relative to the learner's own first day. `album.js` takes the
+earliest date in `goodday30.v1` as the start, counts the days elapsed from it, and slips
+the first unearned day whose position in the plan is already behind that count. The dates
+in `days.json` are printed on the day cards because they are useful once someone is
+going, but they never decide what is late: a visitor with nothing earned sees no slipped
+card at all, and someone who starts in March gets the same first day as someone who
+starts in December.
