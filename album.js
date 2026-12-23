@@ -43,9 +43,14 @@
       el.classList.toggle('locked',!on);
       el.textContent = on ? 'ready \u00b7 '+P[k].name : 'needs '+ (P[k]?P[k].name:'a plate');
     });
-    // slipped card: earliest scheduled day in the past and unearned
-    var t=isoToday(), slip=null;
-    D.forEach(function(d){ if(!slip && !S.days[d.n] && d.date < t) slip=d; });
+    // slipped card: counted from the learner's own first day, never from the calendar,
+    // so a set nobody has started is ready rather than late.
+    var t=isoToday(), slip=null, start=null;
+    Object.keys(S.days).forEach(function(k){ var v=S.days[k]; if(v && (!start || v<start)) start=v; });
+    if(start){
+      var elapsed=Math.floor((Date.parse(t+'T00:00:00')-Date.parse(start+'T00:00:00'))/86400000);
+      for(var i=0;i<D.length;i++){ if(!S.days[D[i].n] && i<elapsed){ slip=D[i]; break; } }
+    }
     var sl=document.getElementById('slip');
     if(sl){ if(slip){ sl.hidden=false; var dn=sl.querySelector('.dn'), sn=sl.querySelector('.sn'), nn=sl.querySelector('.slipnote');
         if(dn)dn.textContent=pad(slip.n); if(sn)sn.textContent=slip.name; if(nn)nn.textContent='day '+pad(slip.n)+' \u00b7 '+nice(slip.date)+' \u00b7 still yours, later'; }
